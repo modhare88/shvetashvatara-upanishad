@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Śvetāśvatara Upaniṣad — Verse by Verse</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<h1>श्वेताश्वतरोपनिषद्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad — Verse by Verse</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद — श्लोकानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The most openly theistic of the principal Upaniṣads — a verse teaching of the Kṛṣṇa Yajurveda that asks at the outset what the cause of the world is, and answers with a God — is presented here complete: all 113 verses in six adhyāyas. It opens with the deliberators on Brahman weighing time, nature, fate and chance as the cause, and finding the answer instead in meditation: the Deity&#x27;s own power, hidden by its own effects, turning the wheel of Brahman in which the soul revolves. A whole adhyāya then teaches yoga — the erect posture, the restrained breath, the clean and sheltered place, the first lights that herald the vision — before the God is named: Rudra, one without a second, with eyes and faces everywhere, who is yet the thumb-sized Self in the heart, &#x27;subtler than the subtle, greater than the great&#x27;. The hymn widens to take in everything: he is woman and man, boy and tottering elder, the blue fly and the green parrot, the cloud heavy with lightning, the seasons and the seas; the unborn she-goat of the three colours is nature, and nature is named māyā, whose ruler is the great Lord; knowledge and ignorance themselves lie hidden in the imperishable, and their ruler is another. At the end the text names its teacher — Śvetāśvatara, who by the power of austerity and the grace of God realised Brahman and proclaimed this supremely holy knowledge, esteemed by the assembly of seers, to the ascetics of the highest order — and closes on devotion: to that great soul who has supreme devotion to the God, and to the guru as to the God, the truths spoken here shine forth. A slow, verse-by-verse deep dive: Devanagari and IAST, sandhi-vigraha, anvaya, the bhāṣya attributed to Śaṅkara in Sanskrit with English and Marathi translation, word-by-word study, English and Marathi translations and spiritual meaning. The English of text and bhāṣya alike is Swami Gambhirananda&#x27;s. Verses are cited as adhyāya.verse, in files numbered 1–113 in sequence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मुख्य उपनिषदांपैकी सर्वांत उघडपणे ईश्वरवादी असे हे उपनिषद — कृष्ण यजुर्वेदाचे पद्य-शिक्षण, जे सुरुवातीलाच जगाचे कारण काय आहे असे विचारते आणि एका देवाने उत्तर देते — येथे संपूर्ण सादर केले आहे: सहा अध्यायांतील सर्व 113 श्लोक. त्याची सुरुवात ब्रह्मवादींनी होते, जे काळ, स्वभाव, नियती व यदृच्छा यांना कारण म्हणून तोलतात, आणि उत्तर त्याऐवजी ध्यानात शोधतात: देवाची स्वतःची शक्ती, तिच्या कार्यांनी झाकलेली, ब्रह्मचक्र फिरवत असलेली ज्यात जीव फिरतो. मग संपूर्ण एक अध्याय योग शिकवतो — ताठ आसन, आवरलेला प्राण, स्वच्छ व आश्रित स्थान, दर्शनाची पूर्वचिन्हे असलेले पहिले प्रकाश — देवाचे नाव घेण्यापूर्वी: रुद्र, एकच, दुसरा नसलेला, डोळे व मुखे सर्वत्र असलेला, जो तरीही हृदयातील अंगुष्ठमात्र आत्मा आहे, &#x27;सूक्ष्माहून सूक्ष्म, महानाहून महान&#x27;. स्तोत्र सर्व काही सामावून घेण्यासाठी विस्तारते: तो स्त्री व पुरुष आहे, बालक व डगमगणारा वृद्ध आहे, निळा भ्रमर व हिरवा पोपट आहे, वीजांनी भरलेला मेघ, ऋतू व समुद्र आहे; तीन वर्णांची अजन्मा अजा म्हणजे प्रकृती, आणि प्रकृतीला माया म्हटले जाते, जिचा शासक महेश्वर आहे; विद्या व अविद्या स्वतः अविनाशीत दडलेल्या आहेत, आणि त्यांचा शासक वेगळा आहे. शेवटी ग्रंथ आपल्या आचार्याचे नाव घेतो — श्वेताश्वतर, ज्याने तपाच्या प्रभावाने व देवाच्या प्रसादाने ब्रह्माचा साक्षात्कार केला आणि ऋषिसंघाने मान्य केलेले हे परम पवित्र ज्ञान अत्याश्रमींना सांगितले — आणि भक्तीवर संपतो: ज्याला देवाविषयी परम भक्ती आहे, आणि गुरूविषयी देवाप्रमाणे भक्ती आहे, त्या महात्म्याला येथे सांगितलेले अर्थ प्रकाशित होतात. एक हळुवार, श्लोक-दर-श्लोक सखोल अभ्यास: देवनागरी व IAST, संधि-विग्रह, अन्वय, शंकराचार्यांना अभिप्रेत केलेले भाष्य संस्कृतात इंग्रजी व मराठी भाषांतरासह, शब्दशः अभ्यास, इंग्रजी व मराठी भाषांतरे आणि आध्यात्मिक अर्थ. ग्रंथाचे व भाष्याचे दोन्हींचे इंग्रजी स्वामी गंभीरानंद यांचे आहे. श्लोकांचा निर्देश अध्याय.श्लोक असा केला जातो, फायली क्रमाने 1–113 अशा क्रमांकित आहेत.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ।<br>तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥<br>ॐ शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai |<br>tejasvi nāvadhītam astu mā vidviṣāvahai ||<br>oṃ śāntiḥ śāntiḥ śāntiḥ ||</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Oṃ. May He protect us both (teacher and pupil). May He nourish us both. May we work together with energy and vigour. May our study be luminous; may we never dislike one another. Oṃ. Peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ. त्याने आम्हा दोघांचेही (गुरू आणि शिष्य) रक्षण करावे. त्याने आम्हा दोघांचेही पोषण करावे. आम्ही दोघेही सामर्थ्याने आणि उत्साहाने एकत्र कार्य करू या. आमचा अभ्यास तेजस्वी होवो; आम्ही कधीही एकमेकांचा द्वेष करू नये. ॐ. शांती, शांती, शांती.</p></div></div>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Śvetāśvatara sits in the Kṛṣṇa Yajurveda and why it counts as a late principal Upaniṣad, its God — Rudra-Śiva as the cause of the world, the ruler of māyā and the Self in every heart — its teaching of yoga, the sage who gives it his name and proclaims it only at the end, the sources of this edition, and its commentaries, headed by the bhāṣya attributed to Śaṅkara.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: श्वेताश्वतर कृष्ण यजुर्वेदात कुठे बसते आणि ते नंतरचे मुख्य उपनिषद का गणले जाते, त्याचा देव — रुद्र-शिव जगाचे कारण, मायेचा शासक व प्रत्येक हृदयातील आत्मा म्हणून — त्याचे योगशिक्षण, त्याला आपले नाव देणारा व केवळ शेवटी ते घोषित करणारा ऋषी, या आवृत्तीचे स्रोत, आणि तिच्या टीका, त्यांत अग्रस्थानी शंकराचार्यांना अभिप्रेत केलेले भाष्य.</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">6 sections and 113 pages, one for each verse. The longest section is Adhyāya 6 (23 pages).</span><span class="bl-mr lang-mr">6 विभाग आणि 113 पाने. सर्वांत मोठा विभाग: अध्याय 6 (23 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="adhyaya-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Adhyāya 1 — The Question of the Cause: The Wheel of Brahman</span><span class="bl-mr lang-mr">अध्याय 1 — कारणाचा प्रश्न: ब्रह्मचक्र</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The six adhyāyas</span><span class="bl-mr lang-mr">सहा अध्याय</span></h2>
+
+<a class="ch-card" href="adhyaya-01/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 1 — The Question of the Cause: The Wheel of Brahman</span><span class="bl-mr lang-mr">अध्याय 1 — कारणाचा प्रश्न: ब्रह्मचक्र</span></h3>
+  <div class="deva">प्रथमोऽध्यायः</div>
+  <p class="meta">The deliberators on Brahman ask what the cause of the world is; the candidates are weighed and set aside, until meditation discloses God&#x27;s own power, hidden by its effects, turning the great wheel in which the soul revolves · Verses 1.1–1.16 verses</p>
+  <div class="ovibar" title="16 pages"><i style="width:70%"></i></div>
+  <p><span class="lang-en">The first adhyāya poses the question the whole Upaniṣad answers. The deliberators on Brahman ask for a cause that explains birth, life and dissolution at once; time, nature, fate, chance, the elements and the soul are weighed and found wanting, singly and together. Meditation then discloses what argument could not: the Deity&#x27;s own power, hidden by its effects, turning the wheel of Brahman — its rim, spokes and fasteners counted out like the categories of the world — and sweeping the soul along the river of the senses until, knowing the Controller as other than itself and favoured by him, it attains immortality. The chapter closes with the threefold Brahman of enjoyer, enjoyed and impeller, and with the friction of the fire-sticks: the Self hidden in the body, brought out by truth, austerity and the churning of meditation on Om.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पहिला अध्याय संपूर्ण उपनिषद ज्या प्रश्नाचे उत्तर देते तो प्रश्न मांडतो. ब्रह्मवादी असे कारण मागतात जे जन्म, जीवन आणि लय यांचे एकाच वेळी स्पष्टीकरण देईल; काळ, स्वभाव, नियती, यदृच्छा, भूते आणि जीव हे एकेकटे व एकत्रही तपासून अपुरे ठरतात. मग युक्तिवादाला जे जमले नाही ते ध्यान प्रकट करते: देवाची स्वतःची शक्ती, तिच्या कार्यांनी झाकलेली, ब्रह्मचक्र फिरवत असलेली — त्याचे वलय, अरे व प्रतिअरे जगाच्या वर्गांप्रमाणे मोजलेले — आणि नियंत्याला स्वतःहून भिन्न जाणून व त्याच्याकडून अनुग्रहित होऊन अमृतत्व मिळेपर्यंत जीवाला इंद्रियांच्या नदीत वाहवत नेणारी. अध्याय भोक्ता, भोग्य व प्रेरक या त्रिविध ब्रह्माने, आणि अरणींच्या घर्षणाने संपतो: शरीरात दडलेला आत्मा, सत्य, तप आणि ॐकारावरील ध्यानाच्या मंथनाने बाहेर येणारा.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-02/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 2 — Yoga: The Path of Meditation</span><span class="bl-mr lang-mr">अध्याय 2 — योग: ध्यानाचा मार्ग</span></h3>
+  <div class="deva">द्वितीयोऽध्यायः</div>
+  <p class="meta">The Sun is invoked in verses taken from the Ṛgveda, and then the text turns practical: posture, breath, the place of practice, the first signs of yoga and its fruits, until the yogi sees the birthless God and is freed from every fetter · Verses 2.1–2.17 verses</p>
+  <div class="ovibar" title="17 pages"><i style="width:74%"></i></div>
+  <p><span class="lang-en">The second adhyāya teaches the means. After a liturgy borrowed from the Ṛgveda&#x27;s hymns to Savitṛ, the Sun who impels all minds, it gives the oldest systematic yoga instruction in the Upaniṣads: the body held erect in its three parts, the senses withdrawn into the heart, the breath restrained, the mind held like a chariot with vicious horses, and a clean, level, wind-sheltered place to practise in. It then describes, for the first time, the phenomenology of progress — the luminous forms that herald Brahman&#x27;s manifestation, the body remade by yoga&#x27;s fire beyond disease, age and death, and the first signs of lightness, health and clarity — and ends with the polished mirror of the Self realised, and salutations to the God who is in fire, in water, in plants and in trees.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>दुसरा अध्याय साधन शिकवतो. सर्व मनांना प्रेरणा देणाऱ्या सवित्याला, सूर्याला, उद्देशून असलेल्या ऋग्वेदाच्या सूक्तांतून घेतलेल्या उपासनेनंतर, तो उपनिषदांतील सर्वांत जुनी पद्धतशीर योगशिकवण देतो: शरीर त्याच्या तीन भागांत ताठ धरलेले, इंद्रिये हृदयात आवरलेली, प्राण आवरलेला, मन दुष्ट घोड्यांच्या रथाप्रमाणे धरलेले, आणि साधनेसाठी स्वच्छ, समतल, वाऱ्यापासून आश्रित स्थान. मग तो पहिल्यांदाच प्रगतीचे वर्णनशास्त्र देतो — ब्रह्माचे प्रकटीकरण सूचित करणारी तेजोमय रूपे, रोग, जरा व मृत्यू यांच्या पलीकडे योगाग्नीने पुन्हा घडलेले शरीर, आणि हलकेपणा, आरोग्य व प्रसन्नता ही पहिली चिन्हे — आणि साक्षात्कार झालेल्या आत्म्याच्या घासलेल्या आरशाने, आणि अग्नीत, पाण्यात, ओषधींत व वनस्पतींत असलेल्या देवाच्या नमस्काराने संपतो.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-03/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 3 — Rudra, the One Ruler</span><span class="bl-mr lang-mr">अध्याय 3 — रुद्र, एकमेव शासक</span></h3>
+  <div class="deva">तृतीयोऽध्यायः</div>
+  <p class="meta">The One who rules all worlds by his powers is named: Rudra, who is none other than the supreme Person — eyes and faces everywhere, and yet the thumb-sized Self in the heart, subtler than the subtle and greater than the great · Verses 3.1–3.21 verses</p>
+  <div class="ovibar" title="21 pages"><i style="width:91%"></i></div>
+  <p><span class="lang-en">The third adhyāya names the God. The possessor of the net of māyā, who rules all worlds by his powers and dwells in every being, is Rudra — one only, without a second — and Rudra is the supreme Person of the hymns: eyes and faces everywhere, creator of Hiraṇyagarbha, hymned in verses of prayer borrowed from his own liturgy. To know this great Person, resplendent like the sun and beyond darkness, is to cross death, for there is no other path. Then the scale contracts: the same Person is the thumb-sized Self seated in every heart, the thousand-headed Puruṣa who is all that was and will be, the one who shines by the qualities of all the senses while devoid of senses, who grasps without hands and sees without eyes, subtler than the subtle and greater than the great.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>तिसरा अध्याय देवाला नाव देतो. मायेच्या जाळ्याचा स्वामी, जो आपल्या शक्तींनी सर्व लोकांवर शासन करतो व प्रत्येक भूतात राहतो, तो म्हणजे रुद्र — एकच, दुसरा नसलेला — आणि रुद्र म्हणजेच स्तोत्रांचा परम पुरुष: डोळे व मुखे सर्वत्र, हिरण्यगर्भाचा निर्माता, त्याच्याच स्तोत्रातून घेतलेल्या प्रार्थनाश्लोकांनी स्तवलेला. सूर्यासारख्या तेजस्वी व अंधाराच्या पलीकडे असलेल्या या महान पुरुषाला जाणणे म्हणजे मृत्यू ओलांडणे, कारण दुसरा मार्ग नाही. मग प्रमाण आकुंचित होते: तोच पुरुष प्रत्येक हृदयात बसलेला अंगुष्ठमात्र आत्मा आहे, जे होते व जे होणार आहे ते सर्व असलेला सहस्रशीर्ष पुरुष आहे, सर्व इंद्रियांच्या गुणांनी प्रकाशणारा तरी इंद्रियांनी रहित असा आहे, हातांशिवाय पकडणारा व डोळ्यांशिवाय पाहणारा आहे, सूक्ष्माहून सूक्ष्म व महानाहून महान आहे.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-04/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 4 — The One God in All Beings: Māyā and Her Lord</span><span class="bl-mr lang-mr">अध्याय 4 — सर्व प्राण्यांतील एक देव: माया आणि तिचा स्वामी</span></h3>
+  <div class="deva">चतुर्थोऽध्यायः</div>
+  <p class="meta">The colourless One dispenses all colours; he is woman and man, bird and cloud and season; the unborn she-goat is enjoyed by one unborn one and left by the other; and nature is named outright — māyā, whose ruler is the great Lord · Verses 4.1–4.22 verses</p>
+  <div class="ovibar" title="22 pages"><i style="width:96%"></i></div>
+  <p><span class="lang-en">The fourth adhyāya is the hymn of the one God in all beings. The colourless One dispenses every colour and is himself fire, sun, air and moon, woman and man, child and tottering elder, the blue fly, the green parrot, the lightning-charged cloud, the seasons and the seas. Its centre is the allegory of the unborn she-goat — nature in her three colours — attended by two unborn ones, the soul who enjoys her and stays bound, and the Lord who has left her free; and its companion image of the two birds on one tree, the eating and the watching. Then the text says plainly what the images mean: nature is māyā, the great Lord is māyā&#x27;s ruler, and to know him, hidden in all beings like the film on clarified butter, is the highest peace — beyond day and night, being and non-being, where Śiva alone is.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>चौथा अध्याय म्हणजे सर्व भूतांतील एका देवाचे स्तोत्र आहे. वर्णरहित एक प्रत्येक वर्ण देतो आणि स्वतः अग्नी, सूर्य, वायू व चंद्र आहे, स्त्री व पुरुष आहे, बालक व डगमगणारा वृद्ध आहे, निळा भ्रमर, हिरवा पोपट, वीज धारण करणारा मेघ, ऋतू व समुद्र आहे. त्याचे केंद्र म्हणजे अजन्म्या अजेचे रूपक — तिच्या तीन वर्णांतील प्रकृती — जिच्यासोबत दोन अजन्मे आहेत, तिचा उपभोग घेऊन बांधला राहणारा जीव, आणि तिला सोडून मुक्त असलेला ईश्वर; आणि त्याची जोडीची प्रतिमा म्हणजे एकाच झाडावरील दोन पक्षी, खाणारा व पाहणारा. मग पाठ प्रतिमांचा अर्थ उघडपणे सांगतो: प्रकृती म्हणजे माया, महेश्वर म्हणजे मायेचा शासक, आणि तुपावरील सायेसारख्या सर्व भूतांत दडलेल्या त्याला जाणणे म्हणजे परम शांती — दिवस व रात्र, सत व असत यांच्या पलीकडे, जिथे केवळ शिव आहे.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-05/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 5 — The Lord of Knowledge and Ignorance</span><span class="bl-mr lang-mr">अध्याय 5 — ज्ञान आणि अज्ञानाचा स्वामी</span></h3>
+  <div class="deva">पञ्चमोऽध्यायः</div>
+  <p class="meta">Knowledge and ignorance lie hidden in the imperishable, and their ruler is other than both; he fills the first-born Kapila with knowledge, spreads and withdraws each net, and is known in the soul fine as a hair&#x27;s tip divided a thousandfold · Verses 5.1–5.14 verses</p>
+  <div class="ovibar" title="14 pages"><i style="width:61%"></i></div>
+  <p><span class="lang-en">The fifth adhyāya is the text in miniature. Knowledge and ignorance both lie hidden in the imperishable Brahman, and the God who rules them is other than both: the one who presides over every source, who filled the first-born Kapila with knowledge, who spreads each net of manifestation and withdraws it, who shines like the sun in all directions and lies hidden in the Upaniṣads themselves. Against his greatness stands the soul&#x27;s fineness — thumb-sized, a goad&#x27;s point, a hair&#x27;s tip split a hundred and a thousand times, beyond female, male and neuter, taking body after body through its own deeds — until, realising the beginningless and infinite One in the midst of the world&#x27;s flux, it is freed from every fetter.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पाचवा अध्याय म्हणजे लघुरूपातील ग्रंथ आहे. विद्या व अविद्या दोन्ही अविनाशी ब्रह्मात दडलेल्या आहेत, आणि त्यांच्यावर शासन करणारा देव दोघांहून वेगळा आहे: प्रत्येक उगमावर अधिष्ठान करणारा, आदिजन्मा कपिलाला ज्ञानाने भरणारा, प्रत्येक जाळे पसरून आवरणारा, सर्व दिशांत सूर्याप्रमाणे चमकणारा आणि स्वतः उपनिषदांतच दडलेला असा तो. त्याच्या महानतेसमोर जीवाचे सूक्ष्मपण उभे आहे — अंगुष्ठमात्र, अंकुशाचे टोक, शंभर व हजार वेळा विभागलेले केसाचे टोक, स्त्री, पुरुष व नपुंसक यांच्या पलीकडे असलेला, आपल्या कर्मांनी शरीरामागून शरीर घेणारा — अगदी जगाच्या प्रवाहाच्या मध्ये असलेल्या अनादी व अनंत त्याचा साक्षात्कार करून तो प्रत्येक पाशातून मुक्त होईपर्यंत.</span></p>
+</a>
+<a class="ch-card" href="adhyaya-06/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 6 — The Teacher Śvetāśvatara: Devotion and Grace</span><span class="bl-mr lang-mr">अध्याय 6 — गुरू श्वेताश्वतर: भक्ती आणि कृपा</span></h3>
+  <div class="deva">षष्ठोऽध्यायः</div>
+  <p class="meta">The false causes are dismissed a last time; the God beyond the tree of the world is praised as maker of time and refuge of the surrendered; and the text at last names its teacher, and ends on devotion to God and guru alike · Verses 6.1–6.23 verses</p>
+  <div class="ovibar" title="23 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">The sixth adhyāya closes the enquiry. Nature and time are dismissed as causes for the last time: it is God&#x27;s greatness that turns the wheel of Brahman. He is the maker of time itself, omniscient, the beginning and the cause of union, beyond the three times, above the tree of the world; to him actions and their fruits are surrendered, and with the destruction of deeds the soul passes beyond. The praise rises to its height — the supreme Lord of lords, without equal or superior, whose knowledge, strength and action are his own nature, who hides himself in all beings as the spider hides in its own threads, by whose light the sun and moon and lightning shine — and then, only then, the text names its teacher: Śvetāśvatara, who by austerity and grace realised Brahman and proclaimed this supremely holy, guarded knowledge to the ascetics of the highest order. The last word is devotion: to God, and to the guru as to God.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>सहावा अध्याय विचारणा बंद करतो. स्वभाव व काळ ही कारणे म्हणून शेवटच्या वेळी नाकारली जातात: देवाचा महिमाच ब्रह्मचक्र फिरवतो. तो स्वतः काळाचा कर्ता आहे, सर्वज्ञ आहे, संयोगाचा आरंभ व कारण आहे, त्रिकालाच्या पलीकडे आहे, जगरूपी वृक्षाच्या वर आहे; त्याला कर्मे व त्यांची फळे समर्पित केली जातात, आणि कर्मांच्या नाशासह जीव पलीकडे जातो. स्तवन त्याच्या उंचीवर चढते — अधिपतींचा परम अधिपती, समान वा श्रेष्ठ नसलेला, ज्याचे ज्ञान, बल व क्रिया त्याचा स्वतःचा स्वभाव आहेत, जो कोळी आपल्या धाग्यांत लपतो तसा सर्व भूतांत स्वतःला लपवतो, ज्याच्या प्रकाशाने सूर्य व चंद्र व वीज प्रकाशतात — आणि मग, केवळ मगच, पाठ आपल्या आचार्याचे नाव घेतो: श्वेताश्वतर, ज्याने तप व प्रसाद यांनी ब्रह्माचा साक्षात्कार केला आणि हे परम पवित्र, रक्षिलेले ज्ञान अत्याश्रमींना सांगितले. शेवटचा शब्द म्हणजे भक्ती: देवाला, आणि गुरूला देवाप्रमाणे.</span></p>
+</a>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 6 — The Teacher Śvetāśvatara: Devotion and Grace — Śvetāśvatara Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Śvetāśvatara</span><span class="bl-mr lang-mr">श्वेताश्वतर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 6 — The Teacher Śvetāśvatara: Devotion and Grace</span><span class="bl-mr lang-mr">अध्याय 6 — गुरू श्वेताश्वतर: भक्ती आणि कृपा</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 6 — The Teacher Śvetāśvatara: Devotion and Grace</span><span class="bl-mr lang-mr">अध्याय 6 — गुरू श्वेताश्वतर: भक्ती आणि कृपा</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">षष्ठोऽध्यायः</div>
+<p class="meta">The false causes are dismissed a last time; the God beyond the tree of the world is praised as maker of time and refuge of the surrendered; and the text at last names its teacher, and ends on devotion to God and guru alike · Verses 6.1–6.23 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The last adhyāya returns to the first question and closes it. &#x27;Some intelligent ones speak of inherent nature as the cause; similarly, others under delusion say that it is time. But it is the greatness of God in the world by which this wheel of Brahman is turned&#x27; (6.1). He by whom all this is pervaded in order is the knower, &#x27;the maker of time, endowed with qualities, and omniscient&#x27; (6.2); under his rule the work unfolds — earth, water, fire, air and space thought of in their order (6.3). The response asked of the soul is surrender of the account itself: he who performs actions endowed with the qualities and offers up all his states to God finds, when they cease, his accumulated deeds destroyed, and with the destruction of deeds passes in truth beyond (6.4) — to the God who is the beginning and the cause of union, &#x27;beyond the three times and partless&#x27; (6.5), who stands &#x27;above the tree of the world, above time and above form&#x27; (6.6).</p><p>The praise then gathers into the text&#x27;s most concentrated doxology. &#x27;We know Him — the effulgent One who is the supreme and great Lord of lords, who is the supreme God of gods, who is the master of masters, who is adorable&#x27; (6.7). &#x27;He has neither a body nor an organ; none is seen to be either equal or superior to Him. His supreme power is revealed as manifold indeed, and his knowledge, strength and action are natural to him&#x27; (6.8). There is no ruler of him in the world, and no controller, and no ground from which to infer him (6.9); as a spider covers itself with threads drawn from its own substance, so the one God covers himself with the things born of nature (6.10); he remains hidden in all beings, all-pervading, the indwelling Self of all beings, the overseer of works, the dweller in all beings, the witness, the conscious one, the absolute, devoid of qualities (6.11). &#x27;There the sun does not shine, nor the moon and the stars; nor do these lightnings shine — how then this fire? Everything shines after him who shines; by his light all this is lighted&#x27; (6.14).</p><p>Only at the end does the text name its human voice. &#x27;As it is well known, Śvetāśvatara, having realised Brahman through the power of austerities and the grace of God, duly proclaimed to the ascetics of the highest order this supremely holy knowledge, esteemed by the assembly of seers&#x27; (6.21). The knowledge is guarded even as it is given: &#x27;This supremely secret knowledge in the Upaniṣads, taught in a previous age, is not to be given to one who is not calm, nor to one who is not a son or a pupil&#x27; (6.22). And the last verse turns the whole enquiry into devotion: &#x27;He who has supreme devotion to the God, and as much to the guru as to the God — to him, to that great soul, the truths declared here become manifest&#x27; (6.23).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा अध्याय पहिल्या प्रश्नाकडे परततो आणि तो बंद करतो. &#x27;काही बुद्धिमान स्वभावाला कारण म्हणतात; त्याचप्रमाणे इतर मोहाने तो काळ असल्याचे म्हणतात. पण जगातील देवाचा महिमाच तो आहे ज्याने हे ब्रह्मचक्र फिरवले जाते&#x27; (6.1). ज्याने हे सर्व क्रमाने व्यापले आहे तो ज्ञाता आहे, &#x27;काळाचा कर्ता, गुणांनी युक्त, आणि सर्वज्ञ&#x27; (6.2); त्याच्या शासनाखाली कार्य उलगडते — पृथ्वी, जल, अग्नी, वायू व आकाश त्यांच्या क्रमाने चिंतिलेले (6.3). जीवाकडून मागितलेला प्रतिसाद म्हणजे हिशेबाचाच समर्पणभाव: जो गुणांनी युक्त कर्मे करतो आणि आपल्या सर्व अवस्था देवाला अर्पण करतो, त्याला त्या संपल्यावर आपली संचित कर्मे नष्ट झालेली आढळतात, आणि कर्मांच्या नाशासह तो खरोखर पलीकडे जातो (6.4) — त्या देवाकडे जो संयोगाचा आरंभ व कारण आहे, &#x27;त्रिकालाच्या पलीकडे व निष्कल&#x27; (6.5), जो &#x27;जगरूपी वृक्षाच्या वर, काळाच्या वर व रूपाच्या वर&#x27; उभा आहे (6.6).</p><p>मग स्तवन ग्रंथाच्या सर्वांत घन स्तुतीत एकवटते. &#x27;आम्ही त्याला जाणतो — तो तेजस्वी, जो अधिपतींचा परम व महान अधिपती आहे, जो देवांचा परम देव आहे, जो स्वाम्यांचा स्वामी आहे, जो पूजनीय आहे&#x27; (6.7). &#x27;त्याला शरीरही नाही व इंद्रियही नाही; कोणीही त्याच्या समान वा त्याच्याहून श्रेष्ठ दिसत नाही. त्याची परम शक्ती खरोखर विविध म्हणून प्रकट होते, आणि त्याचे ज्ञान, बल व क्रिया त्याला स्वाभाविक आहेत&#x27; (6.8). जगात त्याचा शासक नाही, आणि नियंता नाही, आणि त्याचा अनुमान करण्याचा आधार नाही (6.9); ज्याप्रमाणे कोळी स्वतःच्या द्रव्यातून काढलेल्या धाग्यांनी स्वतःला झाकतो, त्याप्रमाणे एकच देव प्रकृतीपासून जन्मलेल्या वस्तूंनी स्वतःला झाकतो (6.10); तो सर्व भूतांत दडलेला राहतो, सर्वव्यापी, सर्व भूतांचा अंतरात्मा, कर्मांचा अधिष्ठाता, सर्व भूतांत राहणारा, साक्षी, चेतन, केवल, निर्गुण (6.11). &#x27;तिथे सूर्य प्रकाशत नाही, चंद्र व तारेही नाहीत; या विजाही प्रकाशत नाहीत — मग हा अग्नी कसा? तो प्रकाशतो म्हणून मागून सर्व प्रकाशते; त्याच्या प्रकाशाने हे सर्व प्रकाशित होते&#x27; (6.14).</p><p>केवळ शेवटी पाठ आपल्या मानवी स्वराचे नाव घेतो. &#x27;प्रसिद्ध आहे त्याप्रमाणे, श्वेताश्वतराने तपाच्या प्रभावाने व देवाच्या प्रसादाने ब्रह्माचा साक्षात्कार करून, ऋषिसंघाने मान्य केलेले हे परम पवित्र ज्ञान अत्याश्रमींना यथोचित सांगितले&#x27; (6.21). दिले जात असतानाही ज्ञान रक्षिलेले आहे: &#x27;उपनिषदांतील हे परम गुप्त ज्ञान, पूर्वकाली शिकवलेले, जो शांत नाही त्याला देऊ नये, आणि जो पुत्र वा शिष्य नाही त्यालाही देऊ नये&#x27; (6.22). आणि शेवटचा श्लोक संपूर्ण विचारणेला भक्तीत रूपांतरित करतो: &#x27;ज्याला देवाविषयी परम भक्ती आहे, आणि गुरूविषयी देवाइतकीच भक्ती आहे — त्याला, त्या महात्म्याला, येथे सांगितलेले अर्थ प्रकट होतात&#x27; (6.23).</p></div>
+<ul class="themes lang-en"><li>Neither nature nor time: it is God&#x27;s greatness that turns the wheel of Brahman (6.1–6.2)</li><li>The maker of time, omniscient; actions and their fruits surrendered to him (6.2–6.4)</li><li>Beyond the three times and partless; above the tree of the world (6.5–6.6)</li><li>&#x27;We know Him, the supreme Lord of lords, the supreme God of gods&#x27; (6.7–6.9)</li><li>The spider covering itself with its own threads; the witness hidden in all beings (6.10–6.11)</li><li>&#x27;There the sun does not shine&#x27;: everything shines after him who shines (6.14)</li><li>Śvetāśvatara proclaims the teaching to the ascetics of the highest order (6.21); supreme devotion to God and to the guru (6.23)</li></ul><ul class="themes lang-mr"><li>स्वभावही नव्हे व काळही नव्हे: देवाचा महिमाच ब्रह्मचक्र फिरवतो (6.1–6.2)</li><li>काळाचा कर्ता, सर्वज्ञ; कर्मे व त्यांची फळे त्याला समर्पित (6.2–6.4)</li><li>त्रिकालाच्या पलीकडे व निष्कल; जगरूपी वृक्षाच्या वर (6.5–6.6)</li><li>&#x27;आम्ही त्याला जाणतो, अधिपतींचा परम अधिपती, देवांचा परम देव&#x27; (6.7–6.9)</li><li>स्वतःच्या धाग्यांनी स्वतःला झाकणारा कोळी; सर्व भूतांत दडलेला साक्षी (6.10–6.11)</li><li>&#x27;तिथे सूर्य प्रकाशत नाही&#x27;: तो प्रकाशतो म्हणून सर्व प्रकाशते (6.14)</li><li>श्वेताश्वतर अत्याश्रमींना शिक्षण सांगतो (6.21); देव व गुरू यांच्याविषयी परम भक्ती (6.23)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="113"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="113" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.1</span><span class="bl-mr lang-mr">श्लोक 6.1</span></span>
+  <span><span class="deva verse-first">स्वभावमेके कवयो वदन्ति कालं तथान्ये परिमुह्यमानाः । देवस्यैष महिमा तु लोके येनेदं भ्राम्यते ब्रह्मचक्रम्</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.2</span><span class="bl-mr lang-mr">श्लोक 6.2</span></span>
+  <span><span class="deva verse-first">येनावृतं नित्यमिदं हि सर्वं ज्ञः कालकालो गुणी सर्वविद्यः । तेनेशितं कर्म विवर्तते ह पृथिव्यप्तेजोनिलखानि चिन्त्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.3</span><span class="bl-mr lang-mr">श्लोक 6.3</span></span>
+  <span><span class="deva verse-first">तत्कर्म कृत्वा विनिवर्त्य भूयस्तत्त्वस्य तत्त्वेन समेत्य योगम् । एकेन द्वाभ्यां त्रिभिरष्टभिर्वा कालेन चैवात्मगुणैश्च सूक्ष्मैः</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.4</span><span class="bl-mr lang-mr">श्लोक 6.4</span></span>
+  <span><span class="deva verse-first">आरभ्य कर्माणि गुणान्वितानि भावांश्च सर्वान् विनियोजयेद्यः । तेषामभावे कृतकर्मनाशः कर्मक्षये याति स तत्त्वतोऽन्यः</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.5</span><span class="bl-mr lang-mr">श्लोक 6.5</span></span>
+  <span><span class="deva verse-first">आदिः स संयोगनिमित्तहेतुः परस्त्रिकालादकलोऽपि दृष्टः । तं विश्वरूपं भवभूतमीड्यं देवं स्वचित्तस्थमुपास्य पूर्वम्</span></span>
+</a>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.6</span><span class="bl-mr lang-mr">श्लोक 6.6</span></span>
+  <span><span class="deva verse-first">स वृक्षकालाकृतिभिः परोऽन्यो यस्मात्प्रपञ्चः परिवर्ततेऽयम् । धर्मावहं पापनुदं भगेशं ज्ञात्वात्मस्थममृतं विश्वधाम</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.7</span><span class="bl-mr lang-mr">श्लोक 6.7</span></span>
+  <span><span class="deva verse-first">तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् । पतिं पतीनां परमं परस्ताद्विदाम देवं भुवनेशमीड्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.8</span><span class="bl-mr lang-mr">श्लोक 6.8</span></span>
+  <span><span class="deva verse-first">न तस्य कार्यं करणं च विद्यते न तत्समश्चाभ्यधिकश्च दृश्यते । परास्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च</span></span>
+</a>
+<a class="verse-link" href="verse-99.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.9</span><span class="bl-mr lang-mr">श्लोक 6.9</span></span>
+  <span><span class="deva verse-first">न तस्य कश्चित्पतिरस्ति लोके न चेशिता नैव च तस्य लिङ्गम् । स कारणं करणाधिपाधिपो न चास्य कश्चिज्जनिता न चाधिपः</span></span>
+</a>
+<a class="verse-link" href="verse-100.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.10</span><span class="bl-mr lang-mr">श्लोक 6.10</span></span>
+  <span><span class="deva verse-first">यस्तन्तुनाभ इव तन्तुभिः प्रधानजैः स्वभावतः । देव एकः स्वमावृणोति स नो दधात् ब्रह्माप्ययम्</span></span>
+</a>
+<a class="verse-link" href="verse-101.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.11</span><span class="bl-mr lang-mr">श्लोक 6.11</span></span>
+  <span><span class="deva verse-first">एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा । कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च</span></span>
+</a>
+<a class="verse-link" href="verse-102.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.12</span><span class="bl-mr lang-mr">श्लोक 6.12</span></span>
+  <span><span class="deva verse-first">एको वशी निष्क्रियाणां बहूनामेकं बीजं बहुधा यः करोति । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम्</span></span>
+</a>
+<a class="verse-link" href="verse-103.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.13</span><span class="bl-mr lang-mr">श्लोक 6.13</span></span>
+  <span><span class="deva verse-first">नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् । तत्कारणं सांख्ययोगाधिगम्यं ज्ञात्वा देवं मुच्यते सर्वपाशैः</span></span>
+</a>
+<a class="verse-link" href="verse-104.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.14</span><span class="bl-mr lang-mr">श्लोक 6.14</span></span>
+  <span><span class="deva verse-first">न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति</span></span>
+</a>
+<a class="verse-link" href="verse-105.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.15</span><span class="bl-mr lang-mr">श्लोक 6.15</span></span>
+  <span><span class="deva verse-first">एको हंसः भुवनस्यास्य मध्ये स एवाग्निः सलिले संनिविष्टः । तमेव विदित्वातिमृत्युमेति नान्यः पन्था विद्यतेऽयनाय</span></span>
+</a>
+<a class="verse-link" href="verse-106.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.16</span><span class="bl-mr lang-mr">श्लोक 6.16</span></span>
+  <span><span class="deva verse-first">स विश्वकृद् विश्वविदात्मयोनिर्ज्ञः कालकालो गुणी सर्वविद्यः । प्रधानक्षेत्रज्ञपतिर्गुणेशः संसारमोक्षस्थितिबन्धहेतुः</span></span>
+</a>
+<a class="verse-link" href="verse-107.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.17</span><span class="bl-mr lang-mr">श्लोक 6.17</span></span>
+  <span><span class="deva verse-first">स तन्मयो ह्यमृत ईशसंस्थो ज्ञः सर्वगो भुवनस्यास्य गोप्ता । स ईशे अस्य जगतो नित्यमेव नान्यो हेतुर्विद्यत ईशनाय</span></span>
+</a>
+<a class="verse-link" href="verse-108.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.18</span><span class="bl-mr lang-mr">श्लोक 6.18</span></span>
+  <span><span class="deva verse-first">यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै । तं ह देवमात्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं प्रपद्ये</span></span>
+</a>
+<a class="verse-link" href="verse-109.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.19</span><span class="bl-mr lang-mr">श्लोक 6.19</span></span>
+  <span><span class="deva verse-first">निष्कलं निष्क्रियंशान्तं निरवद्यं निरञ्जनम् । अमृतस्य परंसेतुं दग्धेन्धनमिवानलम्</span></span>
+</a>
+<a class="verse-link" href="verse-110.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.20</span><span class="bl-mr lang-mr">श्लोक 6.20</span></span>
+  <span><span class="deva verse-first">यदा चर्मवदाकाशं वेष्टयिष्यन्ति मानवाः । तदा देवमविज्ञाय दुःखस्यान्तो भविष्यति</span></span>
+</a>
+<a class="verse-link" href="verse-111.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.21</span><span class="bl-mr lang-mr">श्लोक 6.21</span></span>
+  <span><span class="deva verse-first">तपःप्रभावाद् देवप्रसादात् ब्रह्म ह श्वेताश्वतरोऽथ विद्वान् । अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच सम्यगृषिसङ्घजुष्टम्</span></span>
+</a>
+<a class="verse-link" href="verse-112.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.22</span><span class="bl-mr lang-mr">श्लोक 6.22</span></span>
+  <span><span class="deva verse-first">वेदान्ते परमं गुह्यं पुराकल्पे प्रचोदितम् । नाप्रशान्ताय दातव्यं नापुत्रायाशिष्याय वा पुनः</span></span>
+</a>
+<a class="verse-link" href="verse-113.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6.23</span><span class="bl-mr lang-mr">श्लोक 6.23</span></span>
+  <span><span class="deva verse-first">यस्य देवे परा भक्तिः यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः प्रकाशन्ते महात्मनः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-05/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 5 — The Lord of Knowledge and Ignorance</div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Śvetāśvatara library</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

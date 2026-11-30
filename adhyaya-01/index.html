@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 1 — The Question of the Cause: The Wheel of Brahman — Śvetāśvatara Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Śvetāśvatara</span><span class="bl-mr lang-mr">श्वेताश्वतर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1 — The Question of the Cause: The Wheel of Brahman</span><span class="bl-mr lang-mr">अध्याय 1 — कारणाचा प्रश्न: ब्रह्मचक्र</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 1 — The Question of the Cause: The Wheel of Brahman</span><span class="bl-mr lang-mr">अध्याय 1 — कारणाचा प्रश्न: ब्रह्मचक्र</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः</div>
+<p class="meta">The deliberators on Brahman ask what the cause of the world is; the candidates are weighed and set aside, until meditation discloses God&#x27;s own power, hidden by its effects, turning the great wheel in which the soul revolves · Verses 1.1–1.16 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Śvetāśvatara opens not with a teacher and a pupil but with a seminar. &#x27;People accustomed to deliberate on Brahman discuss: What is the nature of Brahman, the Source? From what are we born? By what do we live? And where do we abide in the end?&#x27; (1.1). The questions are the whole programme of the Upaniṣad: a first cause is wanted that will explain birth, life and dissolution together. The second verse parades the candidates the ancient world had to offer — time, inherent nature, fate, chance, the elements, the individual soul as the source — and finds each, and even their combination, wanting: a combination cannot be a self, and the self that exists is not the master of its own pleasure and pain (1.2).</p><p>The answer comes not by argument but by seeing. &#x27;By practising the yoga of meditation they realised the power of the Deity Himself, hidden by its own effects&#x27; (1.3) — devātma-śakti, God&#x27;s own power, concealed by the very qualities (guṇas) through which it works. What the seers then describe is a machinery of bondage: the wheel of Brahman (brahmacakra) with one rim, three tiers, sixteen ends, fifty spokes, twenty fasteners and six sets of eight (1.4), and a river of five turbulent currents — the five senses and their objects, the five elements, the five forms of pain — in whose whirlpools the soul is swept along (1.5). &#x27;The individual soul, considering itself and the Controller as different, revolves in this great Wheel of Brahman; but when favoured by Him, it attains immortality&#x27; (1.6).</p><p>The rest of the adhyāya states what the one reality is and how it is reached. God and the soul are two birthless ones, the one all-knowing, the other ignorant; nature is the mutable, and God the immortal and immutable ruler of the mutable and the soul alike (1.9–1.10). The sum is given in a triad: the enjoyer, the things of enjoyment and the impeller — &#x27;all this that has been spoken of is the threefold Brahman&#x27; (1.12). And the way to it is friction: as fire lies latent in its source, the fire-sticks, and is brought out again by churning, so the Self, hidden in the body as oil is in sesame, ghee in curd, water in river-beds and fire in the sticks, is grasped by the one who seeks it with truth and austerity, when the body is made the lower stick and Om the upper and meditation does the churning (1.13–1.15). The last verse names this Self — all-pervading like ghee inherent in milk — &#x27;the source of self-knowledge and austerity&#x27; (1.16).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्वेताश्वतराची सुरुवात गुरू आणि शिष्य यांनी होत नाही, तर एका विचारसभेने होते. &#x27;ब्रह्मावर विचार करण्याची सवय असलेले लोक चर्चा करतात: कारण असलेले ब्रह्म कोणत्या स्वरूपाचे आहे? आम्ही कशापासून जन्मलो आहोत? आम्ही कशाने जगतो? आणि शेवटी आम्ही कुठे विलीन होतो?&#x27; (1.1). हे प्रश्न म्हणजे संपूर्ण उपनिषदाचा कार्यक्रमच आहे: जन्म, जीवन आणि लय या तिन्हींचे एकत्र स्पष्टीकरण देईल असे आदिकारण हवे आहे. दुसरा श्लोक प्राचीन जगाकडे असलेले उमेदवार रांगेने मांडतो — काळ, स्वभाव, नियती, यदृच्छा, भूते, उगम म्हणून जीवात्मा — आणि प्रत्येकाला, अगदी त्यांच्या संयोगालाही, अपुरा ठरवतो: संयोग आत्मा असू शकत नाही, आणि जो आत्मा आहे तो आपल्या सुखदुःखाचा स्वामी नाही (1.2).</p><p>उत्तर युक्तिवादाने नव्हे तर दर्शनाने येते. &#x27;ध्यानयोगाचा अभ्यास करून त्यांनी देवाची स्वतःची शक्ती पाहिली, जी तिच्या स्वतःच्या कार्यांनी झाकलेली होती&#x27; (1.3) — देवात्मशक्ती, देवाची स्वतःची शक्ती, ज्या गुणांद्वारे ती कार्य करते त्याच गुणांनी झाकलेली. मग द्रष्टे बंधनाचे एक यंत्रच वर्णन करतात: एक वलय, तीन पट्टे, सोळा टोके, पन्नास अरे, वीस प्रतिअरे आणि आठकांचे सहा संच असलेले ब्रह्मचक्र (1.4), आणि पाच उग्र प्रवाहांची नदी — पाच इंद्रिये व त्यांचे विषय, पाच भूते, पाच प्रकारची दुःखे — जिच्या भोवऱ्यांत जीव वाहत जातो (1.5). &#x27;जीवात्मा स्वतःला आणि नियंत्याला भिन्न मानून या महान ब्रह्मचक्रात फिरतो; पण त्याच्याकडून अनुग्रहित झाल्यावर तो अमृतत्व प्राप्त करतो&#x27; (1.6).</p><p>उरलेला अध्याय एकमेव वास्तव काय आहे आणि त्याच्यापर्यंत कसे पोहोचायचे ते सांगतो. देव आणि जीव हे दोन अजन्मे आहेत, एक सर्वज्ञ, दुसरा अज्ञ; प्रकृती विकारी आहे, आणि देव विकारीचे व जीवाचेही अमर व अविकारी शासन करतो (1.9–1.10). सार एका त्रिकात दिले आहे: भोक्ता, भोग्य आणि प्रेरक — &#x27;हे सर्व जे सांगितले गेले आहे ते त्रिविध ब्रह्म आहे&#x27; (1.12). आणि त्याच्याकडचा मार्ग म्हणजे घर्षण: अग्नी त्याच्या उगमात, अरणींत, सुप्त असतो आणि मंथनाने पुन्हा बाहेर येतो, त्याप्रमाणे तिळांत तेल, दह्यात तूप, नद्यांच्या पात्रांत जल आणि अरणींत अग्नी याप्रमाणे शरीरात दडलेला आत्मा, शरीराला खालची अरणी व ॐकाराला वरची अरणी करून ध्यान मंथन करू लागते तेव्हा सत्य व तप यांनी तो शोधणाऱ्याच्या हाती येतो (1.13–1.15). शेवटचा श्लोक दुधात अंतर्भूत असलेल्या तुपाप्रमाणे सर्वव्यापी असलेल्या या आत्म्याला &#x27;आत्मविद्या व तप यांचे मूळ&#x27; म्हणतो (1.16).</p></div>
+<ul class="themes lang-en"><li>The opening questions: what is the cause, from what are we born, by what do we live (1.1)</li><li>The candidates weighed and set aside: time, nature, fate, chance, the elements, the soul (1.2)</li><li>God&#x27;s own power (devātma-śakti), hidden by its own effects, seen in meditation (1.3)</li><li>The wheel of Brahman with its fifty spokes, and the river of five currents (1.4–1.5)</li><li>The soul revolving in the wheel, freed when favoured by the Controller it took for other (1.6)</li><li>The threefold Brahman — enjoyer, enjoyed and impeller (1.12); fire in the sticks, oil in sesame: the Self grasped by truth and austerity (1.13–1.16)</li></ul><ul class="themes lang-mr"><li>आरंभीचे प्रश्न: कारण काय आहे, आम्ही कशापासून जन्मलो, आम्ही कशाने जगतो (1.1)</li><li>तपासलेले व बाजूला सारलेले उमेदवार: काळ, स्वभाव, नियती, यदृच्छा, भूते, जीव (1.2)</li><li>तिच्या स्वतःच्या कार्यांनी झाकलेली देवाची स्वतःची शक्ती (देवात्मशक्ती), ध्यानात पाहिलेली (1.3)</li><li>पन्नास अरे असलेले ब्रह्मचक्र आणि पाच प्रवाहांची नदी (1.4–1.5)</li><li>चक्रात फिरणारा जीव, ज्याला तो भिन्न मानत होता त्या नियंत्याकडून अनुग्रहित झाल्यावर मुक्त (1.6)</li><li>त्रिविध ब्रह्म — भोक्ता, भोग्य व प्रेरक (1.12); अरणींतील अग्नी, तिळांतील तेल: सत्य व तप यांनी गवसणारा आत्मा (1.13–1.16)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="16"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="16" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.1</span><span class="bl-mr lang-mr">श्लोक 1.1</span></span>
+  <span><span class="deva verse-first">ॐ ब्रह्मवादिनो वदन्ति । किं कारणं ब्रह्म कुतः स्म जाता जीवाम केन क्व च सम्प्रतिष्ठा । अधिष्ठिताः केन सुखेतरेषु वर्तामहे ब्रह्मविदो व्यवस्थाम्</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.2</span><span class="bl-mr lang-mr">श्लोक 1.2</span></span>
+  <span><span class="deva verse-first">कालः स्वभावो नियतिर्यदृच्छा भूतानि योनिः पुरुष इति चिन्त्यम् । संयोग एषां न त्वात्मभावादात्मा ह्यनीशः सुखदुःखहेतोः</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.3</span><span class="bl-mr lang-mr">श्लोक 1.3</span></span>
+  <span><span class="deva verse-first">ते ध्यानयोगानुगता अपश्यन्देवात्मशक्तिं स्वगुणैर्निगूढाम् । यः कारणानि निखिलानि तानि कालात्मयुक्तान्यधितिष्ठत्येकः</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.4</span><span class="bl-mr lang-mr">श्लोक 1.4</span></span>
+  <span><span class="deva verse-first">तमेकनेमिं त्रिवृतं षोडशान्तं शतार्धारं विंशतिप्रत्यराभिः । अष्टकैः षड्भिर्विश्वरूपैकपाशं त्रिमार्गभेदं द्विनिमित्तैकमोहम्</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.5</span><span class="bl-mr lang-mr">श्लोक 1.5</span></span>
+  <span><span class="deva verse-first">पञ्चस्रोतोम्बुं पञ्चयोन्युग्रवक्त्रां पञ्चप्राणोर्मिं पञ्चबुद्ध्यादिमूलाम् । पञ्चावर्तां पञ्चदुःखौघवेगां पञ्चाशद्भेदां पञ्चपर्वामधीमः</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.6</span><span class="bl-mr lang-mr">श्लोक 1.6</span></span>
+  <span><span class="deva verse-first">सर्वाजीवे सर्वसंस्थे बृहन्ते तस्मिन्हंसो भ्राम्यते ब्रह्मचक्रे । पृथगात्मानं प्रेरितारं च मत्वा जुष्टस्ततस्तेनामृतत्वमेति</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.7</span><span class="bl-mr lang-mr">श्लोक 1.7</span></span>
+  <span><span class="deva verse-first">उद्गीतमेतत्परमं तु ब्रह्म तस्मिंस्त्रयं स्वप्रतिष्ठाक्षरं च । अत्रान्तरं ब्रह्मविदो विदित्वा लीना ब्रह्मणि तत्परा योनिमुक्ताः</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.8</span><span class="bl-mr lang-mr">श्लोक 1.8</span></span>
+  <span><span class="deva verse-first">संयुक्तमेतत्क्षरमक्षरं च व्यक्ताव्यक्तं भरते विश्वमीशः । अनीशश्चात्मा बध्यते भोक्तृभावाज्ज्ञात्वा देवं मुच्यते सर्वपाशैः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.9</span><span class="bl-mr lang-mr">श्लोक 1.9</span></span>
+  <span><span class="deva verse-first">ज्ञाज्ञौ द्वावजावीशनीशावजा ह्येका भोक्तृभोगार्थयुक्ता । अनन्तश्चात्मा विश्वरूपो ह्यकर्ता त्रयं यदा विन्दते ब्रह्ममेतत्</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.10</span><span class="bl-mr lang-mr">श्लोक 1.10</span></span>
+  <span><span class="deva verse-first">क्षरं प्रधानममृताक्षरं हरः क्षरात्मानावीशते देव एकः । तस्याभिध्यानाद्योजनात्तत्त्वभावाद्भूयश्चान्ते विश्वमायानिवृत्तिः</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.11</span><span class="bl-mr lang-mr">श्लोक 1.11</span></span>
+  <span><span class="deva verse-first">ज्ञात्वा देवं सर्वपाशापहानिः क्षीणैः क्लेशेर्जन्ममृत्युप्रहाणिः । तस्याभिध्यानात्तृतीयं देहभेदे विश्वैश्वर्यं केवल आप्तकामः</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.12</span><span class="bl-mr lang-mr">श्लोक 1.12</span></span>
+  <span><span class="deva verse-first">एतज्ज्ञेयं नित्यमेवात्मसंस्थं नातः परं वेदितव्यं हि किञ्चित् । भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत्</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.13</span><span class="bl-mr lang-mr">श्लोक 1.13</span></span>
+  <span><span class="deva verse-first">वह्नेर्यथा योनिगतस्य मूर्तिनर्दृश्यते नैव च लिङ्गनाशः । स भूय एवेन्धनयोनिगृह्यस्तद्वोभयं वै प्रणवेन देहे</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.14</span><span class="bl-mr lang-mr">श्लोक 1.14</span></span>
+  <span><span class="deva verse-first">स्वदेहमरणिं कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथनाभ्यासाद्देवं पश्येन्निगूढवत्</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.15</span><span class="bl-mr lang-mr">श्लोक 1.15</span></span>
+  <span><span class="deva verse-first">तिलेषु तैलं दधिनीव सर्पिरापः स्रोतःस्वरणीषु चाग्निः । एवमात्माऽत्मनि गृह्यतेऽसौ सत्येनैनं तपसा योऽनुपश्यति</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1.16</span><span class="bl-mr lang-mr">श्लोक 1.16</span></span>
+  <span><span class="deva verse-first">सर्वव्यापिनमात्मानं क्षीरे सर्पिरिवार्पितम् । आत्मविद्यातपोमूलं तद्ब्रह्मोपनिषत्परं तद्ब्रह्मॊपनिषत्परमिति</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Śvetāśvatara library</div></a><a class="next" href="../adhyaya-02/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 2 — Yoga: The Path of Meditation</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

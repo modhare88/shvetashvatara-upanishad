@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Yoga: The Path of Meditation — Śvetāśvatara Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Śvetāśvatara</span><span class="bl-mr lang-mr">श्वेताश्वतर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 — Yoga: The Path of Meditation</span><span class="bl-mr lang-mr">अध्याय 2 — योग: ध्यानाचा मार्ग</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Yoga: The Path of Meditation</span><span class="bl-mr lang-mr">अध्याय 2 — योग: ध्यानाचा मार्ग</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः</div>
+<p class="meta">The Sun is invoked in verses taken from the Ṛgveda, and then the text turns practical: posture, breath, the place of practice, the first signs of yoga and its fruits, until the yogi sees the birthless God and is freed from every fetter · Verses 2.1–2.17 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The second adhyāya is the most practical chapter among the early Upaniṣads: a short manual of yoga set inside a hymn. It opens with a liturgy — its first verses are taken over, with small changes, from the Ṛgveda&#x27;s hymns to Savitṛ, the Sun as the impeller of all minds. &#x27;While first engaging my mind and the organs, may the Sun, having in view the light of fire, place it on the earth&#x27; (2.1); the wise yoke their minds and their thoughts to the great, omniscient impeller (2.4); the worshipper concentrates with salutations on the eternal Brahman (2.5); and where fire is kindled by rubbing, where the air is stirred and Soma becomes abundant, &#x27;there the mind is born&#x27; (2.6).</p><p>Then the instruction proper begins, and it is bodily. &#x27;Keeping steady the body that has its three parts erect, and withdrawing the organs into the heart with the help of the mind, the wise one should cross, by means of the raft of Brahman, all the currents fraught with dangers&#x27; (2.8). The breath is to be restrained within the body and breathed out through the nostril when it is spent; the mind is to be held unwavering, like a chariot yoked with vicious horses (2.9). Even the place matters: level and clean, free from pebbles, fire and sand, with sounds and water and shelter favourable, in a cave protected from the wind, pleasing to the mind and not painful to the eye (2.10).</p><p>What follows is a phenomenology of progress, the first of its kind: the forms that become forerunners when Brahman manifests itself in yoga — mist, smoke, the sun, wind, fire, fireflies, lightning, crystal, the moon (2.11). When earth, water, fire, air and space come into being and the fivefold attributes of yoga have emerged, the one whose body is made of the fire of yoga knows no disease, no old age, no death (2.12); and the first signs of entering yoga are lightness, health, freedom from greed, clearness of complexion, sweetness of voice, a sweet smell and scant excretions (2.13). The end is pictured as a polishing: &#x27;Just as a disc covered with earth shines as full of light when washed well, so the embodied being, having seen the reality of the Self, becomes one, fulfilled and free from sorrow&#x27; (2.14). The God so realised is birthless, unchanging and untouched by all categories (2.15); he is all the directions, born as the first, and present within the womb (2.16); and the adhyāya closes with the salutation the tradition made famous: &#x27;Salutation again and again to that Deity who is in fire, who is in water, who has entered into the entire creation, who is in the plants, who is in the trees&#x27; (2.17).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा अध्याय हा प्रारंभीच्या उपनिषदांतील सर्वांत व्यावहारिक अध्याय आहे: एका स्तोत्रात बसवलेली योगाची छोटी पुस्तिका. त्याची सुरुवात एका उपासनेने होते — त्याचे पहिले श्लोक सर्व मनांचा प्रेरक असलेल्या सवित्याला, सूर्याला, उद्देशून असलेल्या ऋग्वेदाच्या सूक्तांमधून किरकोळ बदलांसह घेतलेले आहेत. &#x27;प्रथम माझे मन आणि इंद्रिये योजताना, अग्नीची ज्योती लक्षात घेऊन सूर्याने ती पृथ्वीवर ठेवावी&#x27; (2.1); ज्ञानी आपली मने व बुद्धी त्या महान, सर्वज्ञ प्रेरकाला योजतात (2.4); उपासक नमस्कारांसह नित्य ब्रह्मावर मन एकाग्र करतो (2.5); आणि जिथे घर्षणाने अग्नी पेटवला जातो, जिथे वायू हलवला जातो व सोम विपुल होतो, &#x27;तिथे मन जन्माला येते&#x27; (2.6).</p><p>मग खरी शिकवण सुरू होते, आणि ती शारीरिक आहे. &#x27;ज्याचे तीन भाग ताठ आहेत असे शरीर स्थिर ठेवून, आणि मनाच्या साहाय्याने इंद्रिये हृदयात आवरून, ज्ञान्याने ब्रह्मरूपी तारूने सर्व भयावह प्रवाह ओलांडावे&#x27; (2.8). प्राण शरीरात आवरून धरावा आणि तो क्षीण झाल्यावर नाकाने बाहेर सोडावा; मन, दुष्ट घोडे जोडलेल्या रथाप्रमाणे, विचलित न होता धरावे (2.9). जागेलाही महत्त्व आहे: समतल व स्वच्छ, खडे, अग्नी व वाळू यांनी मुक्त, ध्वनी व पाणी व आश्रय अनुकूल असलेली, वाऱ्यापासून संरक्षित गुहा, मनाला प्रसन्न करणारी व डोळ्यांना त्रास न देणारी (2.10).</p><p>यानंतर प्रगतीचे वर्णनशास्त्र येते, त्या प्रकारचे पहिलेच: योगात ब्रह्म प्रकट होऊ लागते तेव्हा पूर्वचिन्हे म्हणून येणारी रूपे — धुके, धूर, सूर्य, वायू, अग्नी, काजवे, वीज, स्फटिक, चंद्र (2.11). पृथ्वी, जल, अग्नी, वायू व आकाश उद्भवतात आणि योगाचे पंचविध गुण प्रकट होतात तेव्हा, ज्याचे शरीर योगाग्नीने घडले आहे त्याला रोग नाही, जरा नाही, मृत्यू नाही (2.12); आणि योगप्रवेशाची पहिली चिन्हे म्हणजे हलकेपणा, आरोग्य, निर्लोभता, वर्णाचा प्रसाद, स्वराचे सौष्ठव, शुभ गंध आणि अल्प मलमूत्र (2.13). शेवट पॉलिश म्हणून चितारला आहे: &#x27;ज्याप्रमाणे मातीने माखलेले बिंब चांगले धुतल्यावर तेजोमय चमकते, त्याप्रमाणे देही आत्मतत्त्व पाहून एक, कृतार्थ व शोकमुक्त होतो&#x27; (2.14). असा साक्षात्कार झालेला देव अजन्मा, स्थिर व सर्व तत्त्वांनी विशुद्ध आहे (2.15); तो सर्व दिशा आहे, पहिला म्हणून जन्मलेला आहे, आणि गर्भातही उपस्थित आहे (2.16); आणि अध्याय परंपरेने प्रसिद्ध केलेल्या त्या नमस्काराने संपतो: &#x27;जो अग्नीत आहे, जो पाण्यात आहे, ज्याने संपूर्ण सृष्टीत प्रवेश केला आहे, जो ओषधींत आहे, जो वनस्पतींत आहे, त्या देवाला पुन्हा पुन्हा नमस्कार&#x27; (2.17).</p></div>
+<ul class="themes lang-en"><li>Savitṛ invoked in verses taken from the Ṛgveda: the Sun as impeller of minds (2.1–2.7)</li><li>Posture and breath: the three parts erect, the organs withdrawn into the heart, the raft of Brahman (2.8–2.9)</li><li>The place of practice: level, clean, sheltered from the wind (2.10)</li><li>The forerunners of manifestation: mist, smoke, sun, wind, fire, lightning, crystal, moon (2.11)</li><li>The body made of yoga&#x27;s fire knows no disease, old age or death; the first signs of yoga (2.12–2.13)</li><li>The polished mirror: seeing the Self, the embodied one becomes fulfilled and free from sorrow (2.14–2.15)</li><li>Salutation to the God in fire, in water, in plants and in trees (2.17)</li></ul><ul class="themes lang-mr"><li>ऋग्वेदातून घेतलेल्या श्लोकांत सवित्याचे आवाहन: मनांचा प्रेरक म्हणून सूर्य (2.1–2.7)</li><li>आसन व प्राण: तीन भाग ताठ, इंद्रिये हृदयात आवरलेली, ब्रह्मरूपी तारू (2.8–2.9)</li><li>साधनेचे स्थान: समतल, स्वच्छ, वाऱ्यापासून आश्रित (2.10)</li><li>प्रकटीकरणाची पूर्वचिन्हे: धुके, धूर, सूर्य, वायू, अग्नी, वीज, स्फटिक, चंद्र (2.11)</li><li>योगाग्नीने घडलेले शरीर: रोग, जरा व मृत्यू नाहीत; योगाची पहिली चिन्हे (2.12–2.13)</li><li>घासलेला आरसा: आत्म्याला पाहून देही कृतार्थ व शोकमुक्त होतो (2.14–2.15)</li><li>अग्नीत, पाण्यात, ओषधींत व वनस्पतींत असलेल्या देवाला नमस्कार (2.17)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="33"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="33" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.1</span><span class="bl-mr lang-mr">श्लोक 2.1</span></span>
+  <span><span class="deva verse-first">युञ्जानः प्रथमं मनस्तत्त्वाय सविता धियः । अग्नेर्ज्योतिर्निचाय्य पृथिव्या अध्याभरत्</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.2</span><span class="bl-mr lang-mr">श्लोक 2.2</span></span>
+  <span><span class="deva verse-first">युक्तेन मनसा वयं देवस्य सवितुः सवे । सुवर्गेयाय शक्त्या</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.3</span><span class="bl-mr lang-mr">श्लोक 2.3</span></span>
+  <span><span class="deva verse-first">युक्त्वाय मनसा देवान् सुवर्यतो धिया दिवम् । बृहज्ज्योतिः करिष्यतः सविता प्रसुवाति तान्</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.4</span><span class="bl-mr lang-mr">श्लोक 2.4</span></span>
+  <span><span class="deva verse-first">युञ्जते मन उत युञ्जते धियो विप्रा विप्रस्य बृहतो विपश्चितः । विहोत्रा दधे वयुनाविदेक इन्मही देवस्य सवितुः परिष्टुतिः</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.5</span><span class="bl-mr lang-mr">श्लोक 2.5</span></span>
+  <span><span class="deva verse-first">युजे वां ब्रह्म पूर्व्यं नमोभिर्विश्लोक एतु पथ्येव सूरेः । शृण्वन्ति विश्वे अमृतस्य पुत्रा आ ये धामानि दिव्यानि तस्थुः</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.6</span><span class="bl-mr lang-mr">श्लोक 2.6</span></span>
+  <span><span class="deva verse-first">अग्निर्यत्राभिमथ्यते वायुर्यत्राधिरुध्यते । सोमो यत्रातिरिच्यते तत्र सञ्जायते मनः</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.7</span><span class="bl-mr lang-mr">श्लोक 2.7</span></span>
+  <span><span class="deva verse-first">सवित्रा प्रसवेन जुषेत ब्रह्म पूर्व्यम् । तत्र योनिं कृणवसे न हि ते पूर्तमक्षिपत्</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.8</span><span class="bl-mr lang-mr">श्लोक 2.8</span></span>
+  <span><span class="deva verse-first">त्रिरुन्नतं स्थाप्य समं शरीरं हृदीन्द्रियाणि मनसा सन्निवेश्य । ब्रह्मोडुपेन प्रतरेत विद्वान्स्रोतांसि सर्वाणि भयावहानि</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.9</span><span class="bl-mr lang-mr">श्लोक 2.9</span></span>
+  <span><span class="deva verse-first">प्राणान्प्रपीड्येह स युक्तचेष्टः क्षीणे प्राणे नासिकयोच्छ्वसीत । दुष्टाश्वयुक्तमिव वाहमेनं विद्वान्मनो धारयेताप्रमत्तः</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.10</span><span class="bl-mr lang-mr">श्लोक 2.10</span></span>
+  <span><span class="deva verse-first">समे शुचौ शर्करावह्निवालुकाविवर्जिते शब्दजलाश्रयादिभिः । मनोनुकूले न तु चक्षुपीडने गुहानिवाताश्रयणे प्रयोजयेत्</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.11</span><span class="bl-mr lang-mr">श्लोक 2.11</span></span>
+  <span><span class="deva verse-first">नीहारधूमार्कानिलानलानां खद्योतविद्युत्स्फटिकशशीनाम् । एतानि रूपाणि पुरःसराणि ब्रह्मण्यभिव्यक्तिकराणि योगे</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.12</span><span class="bl-mr lang-mr">श्लोक 2.12</span></span>
+  <span><span class="deva verse-first">पृथिव्यप्तेजोऽनिलखे समुत्थिते पञ्चात्मके योगगुणे प्रवृत्ते । न तस्य रोगो न जरा न मृत्युः प्राप्तस्य योगाग्निमयं शरीरम्</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.13</span><span class="bl-mr lang-mr">श्लोक 2.13</span></span>
+  <span><span class="deva verse-first">लघुत्वमारोग्यमलोलुपत्वं वर्णप्रसादं स्वरसौष्ठवं च । गन्धः शुभो मूत्रपुरीषमल्पं योगप्रवृत्तिं प्रथमां वदन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.14</span><span class="bl-mr lang-mr">श्लोक 2.14</span></span>
+  <span><span class="deva verse-first">यथैव बिम्बं मृदयोपलिप्तं तेजोमयं भ्राजते तत्सुधान्तम् । तद्वाऽऽत्मतत्त्वं प्रसमीक्ष्य देही एकः कृतार्थो भवते वीतशोकः</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.15</span><span class="bl-mr lang-mr">श्लोक 2.15</span></span>
+  <span><span class="deva verse-first">यदात्मतत्त्वेन तु ब्रह्मतत्त्वं दीपोपमेनेह युक्तः प्रपश्येत् । अजं ध्रुवं सर्वतत्त्वैर्विशुद्धं ज्ञात्वा देवं मुच्यते सर्वपाशैः</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.16</span><span class="bl-mr lang-mr">श्लोक 2.16</span></span>
+  <span><span class="deva verse-first">एषो ह देवः प्रदिशोऽनु सर्वाः पूर्वो ह जातः स उ गर्भे अन्तः । स एव जातः स जनिष्यमाणः प्रत्यङ्जनास्तिष्ठति सर्वतोमुखः</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2.17</span><span class="bl-mr lang-mr">श्लोक 2.17</span></span>
+  <span><span class="deva verse-first">यो देवॊऽग्नौ योऽप्सु यो विश्वं भुवनमाविवेश । य ओषधीषु यो वनस्पतिषु तस्मै देवाय नमो नमः</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 1 — The Question of the Cause: The Wheel of Brahman</div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 3 — Rudra, the One Ruler</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

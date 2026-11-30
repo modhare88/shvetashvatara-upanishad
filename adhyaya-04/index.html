@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 4 — The One God in All Beings: Māyā and Her Lord — Śvetāśvatara Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Śvetāśvatara</span><span class="bl-mr lang-mr">श्वेताश्वतर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 4 — The One God in All Beings: Māyā and Her Lord</span><span class="bl-mr lang-mr">अध्याय 4 — सर्व प्राण्यांतील एक देव: माया आणि तिचा स्वामी</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 4 — The One God in All Beings: Māyā and Her Lord</span><span class="bl-mr lang-mr">अध्याय 4 — सर्व प्राण्यांतील एक देव: माया आणि तिचा स्वामी</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थोऽध्यायः</div>
+<p class="meta">The colourless One dispenses all colours; he is woman and man, bird and cloud and season; the unborn she-goat is enjoyed by one unborn one and left by the other; and nature is named outright — māyā, whose ruler is the great Lord · Verses 4.1–4.22 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth adhyāya is the text&#x27;s great hymn to the one God in the many. &#x27;That Deity, who is one and without colour, and has an inscrutable purpose, dispenses many colours by means of his manifold power; in the beginning the universe emanates from him and in the end it dissolves in him — may he endow us with an auspicious intellect&#x27; (4.1). The identifications cascade: &#x27;That is fire, That is the sun, That is air, and That is the moon; That is the bright one, That is Brahman, That is the waters, That is Prajāpati&#x27; (4.2). &#x27;You are the woman, You are the man, You are the boy, and You are the girl too; You are the old man tottering with a staff; being born, You have faces everywhere&#x27; (4.3). He is the blue fly and the green parrot with red eyes, the cloud pregnant with lightning, the seasons and the oceans (4.4).</p><p>Then comes the allegory the whole tradition quotes. &#x27;With one unborn she-goat, red, white and black, who brings forth many offspring of her own form, one unborn he-goat lies in enjoyment; another unborn one leaves her who has been enjoyed&#x27; (4.5). The she-goat is unborn nature (prakṛti) in her three colours — the three guṇas, sattva, rajas and tamas; of the two unborn ones who attend her, one is the individual soul, who stays and enjoys, and the other is the Lord, who has let her go. The companion image follows at once, shared with the Ṛgveda and the Muṇḍaka: &#x27;Two birds, ever united and having similar names, cling to the same tree; of the two, one eats the sweet fruit, the other, without eating, looks on&#x27; (4.6). On that same tree the soul sits drowned and deluded, grieving for its helplessness — until it sees the other, the adorable Lord, and knows his greatness; then its sorrow passes away (4.7).</p><p>The adhyāya then names the mechanism outright. The Ṛk verses rest on the imperishable, supreme Space where all the gods dwell, and all that the Vedas declare — sacrifices, rites, vows, past and future — the Māyin, the possessor of māyā, creates out of it, while another is confined within by māyā (4.8–4.9). &#x27;One should know Nature to be māyā, and the great Lord to be the ruler of māyā; this whole world is pervaded by beings that are his limbs&#x27; (4.10). Knowing the one God, who presides over source after source, hidden in all beings like the fine film that rises on clarified butter, brings the highest peace (4.11, 4.14, 4.16). At the summit, description cancels itself: &#x27;When there is darkness, there is neither day nor night, neither being nor non-being; there is Śiva alone, who is imperishable — that is the adorable light of Savitṛ, and from that the ancient wisdom flowed forth&#x27; (4.18). &#x27;There is no likeness of him whose name is Great Glory&#x27; (4.19), and his form stands not within the range of sight (4.20). The chapter closes as prayer to Rudra&#x27;s southern, benign face — &#x27;since you are birthless, some frightened one takes refuge in you; O Rudra, protect me for ever with that face&#x27; (4.21) — and with the old Vedic plea: &#x27;Do not destroy us in our offspring and descendants, in our life, in our cattle or in our horses&#x27; (4.22).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथा अध्याय म्हणजे अनेकांत असलेल्या एका देवाचे ग्रंथाचे महान स्तोत्र आहे. &#x27;तो देव, जो एक आहे व वर्णरहित आहे व ज्याचा उद्देश अगम्य आहे, आपल्या विविध शक्तीने अनेक वर्ण देतो; आरंभी विश्व त्याच्यापासून निघते व शेवटी त्याच्यात विलीन होते — तो आम्हाला शुभ बुद्धी देवो&#x27; (4.1). ओळखी ओसंडून वाहतात: &#x27;तेच अग्नी आहे, तेच सूर्य आहे, तेच वायू आहे, आणि तेच चंद्र आहे; तेच शुक्र आहे, तेच ब्रह्म आहे, तेच जल आहे, तेच प्रजापती आहे&#x27; (4.2). &#x27;तू स्त्री आहेस, तू पुरुष आहेस, तू कुमार आहेस आणि तू कुमारीही आहेस; तू काठीने डगमगणारा वृद्ध आहेस; जन्म घेतल्यावर तू सर्वत्र मुखे असलेला आहेस&#x27; (4.3). तो निळा भ्रमर व लाल डोळ्यांचा हिरवा पोपट आहे, वीज गर्भात असलेला मेघ आहे, ऋतू व समुद्र आहे (4.4).</p><p>मग संपूर्ण परंपरा उद्धृत करते ते रूपक येते. &#x27;एक अजन्मा अजा (शेळी), लाल, पांढरी व काळी, जी स्वतःसारखी अनेक प्रजा निर्माण करते, तिच्यासोबत एक अजन्मा अज (बोकड) उपभोग घेत पहुडतो; दुसरा अजन्मा उपभोगलेल्या तिला सोडून देतो&#x27; (4.5). अजा म्हणजे तिच्या तीन वर्णांतील अजन्मा प्रकृती — तीन गुण, सत्त्व, रजस व तमस; तिच्यासोबत असलेल्या दोन अजन्म्यांपैकी एक म्हणजे जीवात्मा, जो राहतो व उपभोगतो, आणि दुसरा म्हणजे ईश्वर, ज्याने तिला सोडले आहे. त्याची जोडीची प्रतिमा लगेच येते, ऋग्वेद व मुण्डक यांच्यासोबत सामायिक असलेली: &#x27;दोन पक्षी, नेहमी जोडलेले व सारख्या नावांचे, एकाच झाडाला चिकटले आहेत; दोघांपैकी एक गोड फळ खातो, दुसरा न खाता पाहतो&#x27; (4.6). त्याच झाडावर जीव बुडालेला व मोहित होऊन, आपल्या असहायतेसाठी शोक करत बसतो — अगदी तो दुसऱ्याला, पूजनीय ईश्वराला, पाहतो व त्याचा महिमा जाणतो तोपर्यंत; मग त्याचा शोक निघून जातो (4.7).</p><p>मग अध्याय ती यंत्रणा थेट नावाने सांगतो. ऋचा त्या अविनाशी, परम आकाशावर प्रतिष्ठित आहेत जिथे सर्व देव राहतात, आणि वेद जे काही सांगतात ते सर्व — यज्ञ, क्रतू, व्रते, भूत व भविष्य — मायी, मायेचा स्वामी, त्यातून निर्माण करतो, तर दुसरा आत मायेने बांधला जातो (4.8–4.9). &#x27;प्रकृतीला माया म्हणून जाणावे, आणि महेश्वराला मायेचा शासक म्हणून जाणावे; हे संपूर्ण जग त्याचे अवयव असलेल्या भूतांनी व्यापले आहे&#x27; (4.10). स्रोतामागून स्रोतावर अधिष्ठान करणाऱ्या, तूपावर येणाऱ्या सूक्ष्म सायेसारख्या सर्व भूतांत दडलेल्या एका देवाला जाणणे परम शांती देते (4.11, 4.14, 4.16). शिखरावर वर्णन स्वतःलाच रद्द करते: &#x27;जिथे अंधार असतो, तिथे दिवसही नाही व रात्रही नाही, सतही नाही व असतही नाही; केवळ शिव आहे, जो अविनाशी आहे — तेच सवित्याचे पूजनीय तेज आहे, आणि त्यातूनच प्राचीन प्रज्ञा प्रवाहित झाली&#x27; (4.18). &#x27;ज्याचे नाव महद् यश आहे त्याची प्रतिमा नाही&#x27; (4.19), आणि त्याचे रूप दृष्टीच्या आवाक्यात उभे राहत नाही (4.20). अध्याय रुद्राच्या दक्षिण, सौम्य मुखाला प्रार्थना करून संपतो — &#x27;तू अजन्मा आहेस म्हणून एक भयभीत तुझा आश्रय घेतो; हे रुद्रा, त्या मुखाने माझे नेहमी रक्षण कर&#x27; (4.21) — आणि त्या जुन्या वैदिक विनंतीने: &#x27;आमच्या संततीत व वंशजांत, आमच्या आयुष्यात, आमच्या गाईंमध्ये वा आमच्या घोड्यांमध्ये आमचा नाश करू नकोस&#x27; (4.22).</p></div>
+<ul class="themes lang-en"><li>The colourless One who dispenses all colours; That is fire, That is the sun (4.1–4.2)</li><li>You are the woman, you are the man: the God in every form of life (4.3–4.4)</li><li>The she-goat red, white and black, and the two unborn ones who enjoy and who leave her (4.5)</li><li>Two birds on the same tree: the eating soul and the watching Lord (4.6–4.7)</li><li>&#x27;Know Nature to be māyā, and the great Lord the ruler of māyā&#x27; (4.10)</li><li>Hidden in all beings like the film on clarified butter: knowing Śiva, the highest peace (4.14–4.17)</li><li>Neither day nor night, neither being nor non-being: Śiva alone (4.18); prayer to Rudra&#x27;s benign face (4.21–4.22)</li></ul><ul class="themes lang-mr"><li>सर्व वर्ण देणारा वर्णरहित एक; तेच अग्नी आहे, तेच सूर्य आहे (4.1–4.2)</li><li>तू स्त्री आहेस, तू पुरुष आहेस: जीवनाच्या प्रत्येक रूपातील देव (4.3–4.4)</li><li>लाल, पांढरी व काळी अजा, आणि उपभोगणारा व तिला सोडणारा असे दोन अजन्मे (4.5)</li><li>एकाच झाडावरील दोन पक्षी: खाणारा जीव आणि पाहणारा ईश्वर (4.6–4.7)</li><li>&#x27;प्रकृतीला माया म्हणून जाणावे, आणि महेश्वराला मायेचा शासक म्हणून&#x27; (4.10)</li><li>तुपावरील सायेसारखा सर्व भूतांत दडलेला: शिवाला जाणणे म्हणजे परम शांती (4.14–4.17)</li><li>दिवसही नाही व रात्रही नाही, सतही नाही व असतही नाही: केवळ शिव (4.18); रुद्राच्या सौम्य मुखाला प्रार्थना (4.21–4.22)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="76"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="76" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.1</span><span class="bl-mr lang-mr">श्लोक 4.1</span></span>
+  <span><span class="deva verse-first">य एकोऽवर्णो बहुधा शक्तियोगाद्वर्णाननेकान्निहितार्थो दधाति । विचैति चान्ते विश्वमादौ स देवः स नो बुद्ध्या शुभया संयुनक्तु</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.2</span><span class="bl-mr lang-mr">श्लोक 4.2</span></span>
+  <span><span class="deva verse-first">तदेवाग्निस्तदादित्यस्तद्वायुस्तदु चन्द्रमाः । तदेव शुक्रं तद्ब्रह्म तदापस्तत्प्रजापतिः</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.3</span><span class="bl-mr lang-mr">श्लोक 4.3</span></span>
+  <span><span class="deva verse-first">त्वं स्त्री त्वं पुमानसि त्वं कुमार उत वा कुमारी । त्वं जीर्णो दण्डेन वञ्चसि त्वं जातो भवसि विश्वतोमुखः</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.4</span><span class="bl-mr lang-mr">श्लोक 4.4</span></span>
+  <span><span class="deva verse-first">नीलः पतङ्गो हरितो लोहिताक्षस्तडिद्गर्भ ऋतवः समुद्राः । अनादिमांस्त्वं विभुत्वेन वर्तसे यतो जातानि भुवनानि विश्वा</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.5</span><span class="bl-mr lang-mr">श्लोक 4.5</span></span>
+  <span><span class="deva verse-first">अजामेकां लोहितशुक्लकृष्णां बह्वीः प्रजाः सृजमानां सरूपाः । अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.6</span><span class="bl-mr lang-mr">श्लोक 4.6</span></span>
+  <span><span class="deva verse-first">द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्योऽभिचाकशीति</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.7</span><span class="bl-mr lang-mr">श्लोक 4.7</span></span>
+  <span><span class="deva verse-first">समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.8</span><span class="bl-mr lang-mr">श्लोक 4.8</span></span>
+  <span><span class="deva verse-first">ऋचो अक्षरे परमे व्योमन्यस्मिन्देवा अधि विश्वे निषेदुः । यस्तं न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.9</span><span class="bl-mr lang-mr">श्लोक 4.9</span></span>
+  <span><span class="deva verse-first">छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच्च वेदा वदन्ति । अस्मान्मायी सृजते विश्वमेतत्तस्मिंश्चान्यो मायया सन्निरुद्धः</span></span>
+</a>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.10</span><span class="bl-mr lang-mr">श्लोक 4.10</span></span>
+  <span><span class="deva verse-first">मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम् । तस्यावयवभूतैस्तु व्याप्तं सर्वमिदं जगत्</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.11</span><span class="bl-mr lang-mr">श्लोक 4.11</span></span>
+  <span><span class="deva verse-first">यो योनिं योनिमधितिष्ठत्येको यस्मिन्निदं सं च विचैति सर्वम् । तमीशानं वरदं देवमीड्यं निचाय्येमां शान्तिमत्यन्तमेति</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.12</span><span class="bl-mr lang-mr">श्लोक 4.12</span></span>
+  <span><span class="deva verse-first">यो देवानां प्रभवश्चोद्भवश्च विश्वाधिको रुद्रो महर्षिः । हिरण्यगर्भं पश्यत जायमानं स नो बुद्ध्या शुभया संयुनक्तु</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.13</span><span class="bl-mr lang-mr">श्लोक 4.13</span></span>
+  <span><span class="deva verse-first">यो देवानामधिपो यस्मिन्ल्लोका अधिश्रिताः । य ईशेऽस्य द्विपदश्चतुष्पदः कस्मै देवाय हविषा विधेम</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.14</span><span class="bl-mr lang-mr">श्लोक 4.14</span></span>
+  <span><span class="deva verse-first">सूक्ष्मातिसूक्ष्मं कलिलस्य मध्ये विश्वस्य स्रष्टारमनेकरूपम् । विश्वस्यैकं परिवेष्टितारं ज्ञात्वा शिवं शान्तिमत्यन्तमेति</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.15</span><span class="bl-mr lang-mr">श्लोक 4.15</span></span>
+  <span><span class="deva verse-first">स एव काले भुवनस्य गोप्ता विश्वाधिपः सर्वभूतेषु गूढः । यस्मिन्युक्ता ब्रह्मर्षयो देवताश्च तमेवं ज्ञात्वा मृत्युपाशांश्छिनत्ति</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.16</span><span class="bl-mr lang-mr">श्लोक 4.16</span></span>
+  <span><span class="deva verse-first">घृतात्परं मण्डमिवातिसूक्ष्मं ज्ञात्वा शिवं सर्वभूतेषु गूढम् । विश्वस्यैकं परिवेष्टितारं ज्ञात्वा देवं मुच्यते सर्वपाशैः</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.17</span><span class="bl-mr lang-mr">श्लोक 4.17</span></span>
+  <span><span class="deva verse-first">एष देवो विश्वकर्मा महात्मा सदा जनानां हृदये सन्निविष्टः । हृदा मनीषा मनसाभिक्लृप्तो य एतद् विदुरमृतास्ते भवन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.18</span><span class="bl-mr lang-mr">श्लोक 4.18</span></span>
+  <span><span class="deva verse-first">यदाऽतमस्तन्न दिवा न रात्रिर्न सन्नचासच्छिव एव केवलः । तदक्षरं तत्सवितुर्वरेण्यं प्रज्ञा च तस्मात्प्रसृता पुराणी</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.19</span><span class="bl-mr lang-mr">श्लोक 4.19</span></span>
+  <span><span class="deva verse-first">नैनमूर्ध्वं न तिर्यञ्चं न मध्ये परिजग्रभत् । न तस्य प्रतिमा अस्ति यस्य नाम महद्यशः</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.20</span><span class="bl-mr lang-mr">श्लोक 4.20</span></span>
+  <span><span class="deva verse-first">न संदृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् । हृदा हृदिस्थं मनसा य एनमेवं विदुरमृतास्ते भवन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.21</span><span class="bl-mr lang-mr">श्लोक 4.21</span></span>
+  <span><span class="deva verse-first">अजात इत्येवं कश्चिद्भीरुः प्रपद्यते । रुद्र यत् दक्षिणं मुखं तेन मां पाहि नित्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4.22</span><span class="bl-mr lang-mr">श्लोक 4.22</span></span>
+  <span><span class="deva verse-first">मा नस्तोके तनये मा न आयुषि मा नो गोषु मा न अश्वेषु रीरिषः । वीरान् मा नो रुद्र भामितोऽवधीर्हविष्मन्तः सदामित्त्वा हवामहे</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-03/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 3 — Rudra, the One Ruler</div></a><a class="next" href="../adhyaya-05/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 5 — The Lord of Knowledge and Ignorance</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

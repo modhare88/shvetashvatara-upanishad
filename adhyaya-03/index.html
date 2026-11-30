@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — Rudra, the One Ruler — Śvetāśvatara Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Śvetāśvatara Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Śvetāśvatara</span><span class="bl-mr lang-mr">श्वेताश्वतर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 3 — Rudra, the One Ruler</span><span class="bl-mr lang-mr">अध्याय 3 — रुद्र, एकमेव शासक</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — Rudra, the One Ruler</span><span class="bl-mr lang-mr">अध्याय 3 — रुद्र, एकमेव शासक</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः</div>
+<p class="meta">The One who rules all worlds by his powers is named: Rudra, who is none other than the supreme Person — eyes and faces everywhere, and yet the thumb-sized Self in the heart, subtler than the subtle and greater than the great · Verses 3.1–3.21 verses</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The third adhyāya gives the God of the first two chapters a name. &#x27;The nondual One who, being the possessor of the Net, rules through His divine powers over all the worlds&#x27; (3.1) — the net (jāla) is māyā, and its possessor is Rudra: &#x27;Rudra is one only; he does not stand for a second. He rules these worlds through his divine powers; he resides within every being; having projected all the worlds, he, the protector, rolls them up at the end of time&#x27; (3.2). The identification is the boldest stroke of this Upaniṣad: Rudra of the Veda — the archer, the healer, the dreaded one who is prayed to for mercy — is declared to be the one God, the cause and the inner ruler of everything.</p><p>The chapter celebrates him in the language of the cosmic Person. He has eyes everywhere, a face everywhere, arms everywhere and feet everywhere, and fashions heaven and earth (3.3); he is the origin and source of the gods, the lord of the universe, who in the beginning created Hiraṇyagarbha, the golden womb (3.4). Two verses of prayer, drawn from the Rudra liturgy, interrupt the praise: &#x27;O Rudra, through that holy form of yours which is not terrifying and which reveals virtue, through that form most beneficent of yours, O dweller in the mountains, make us happy&#x27; (3.5); &#x27;the arrow which you hold in your hand to shoot — make it auspicious, O protector of the mountains; do not injure man or beast&#x27; (3.6). Then the text rises to its best-known sentence: &#x27;I know this great Person who is resplendent like the sun and is beyond darkness. By knowing Him alone one transcends death; there is no other path to go by&#x27; (3.8).</p><p>From the cosmic scale the adhyāya contracts to the heart. There is nothing superior or inferior to the Person, who stands motionless like a tree in the sky, and by whom all this is filled (3.9); he has the faces, heads and necks of all, and resides in the intellect of all beings (3.11); he is the great Lord, the impeller of the inner organ towards its purest attainment (3.12). &#x27;The Person, the indwelling Self, of the size of a thumb, is ever seated in the hearts of men&#x27; (3.13) — the thumb-sized one (aṅguṣṭhamātra) who recurs throughout this text. The Puruṣa hymn is echoed outright: a thousand heads, a thousand eyes, a thousand feet, encompassing the earth on all sides and standing beyond it by ten fingers&#x27; breadth (3.14); &#x27;the Person is indeed all this, what was and what will be&#x27; (3.15). He has hands and feet everywhere and ears everywhere, and pervades all (3.16); he appears as though possessed of the qualities of all the organs, yet is devoid of all the organs (3.17); without hands he grasps and moves swiftly, without eyes he sees, without ears he hears (3.19); and he is &#x27;subtler than the subtle and greater than the great, lodged in the heart of every creature&#x27;, seen through the grace of the Creator by the one who is free from desire and sorrow (3.20).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तिसरा अध्याय पहिल्या दोन अध्यायांच्या देवाला नाव देतो. &#x27;जाळ्याचा स्वामी असलेला अद्वितीय एक, जो आपल्या दिव्य शक्तींद्वारे सर्व लोकांवर शासन करतो&#x27; (3.1) — जाळे (जाल) म्हणजे माया, आणि तिचा स्वामी म्हणजे रुद्र: &#x27;रुद्र एकच आहे; तो दुसऱ्यासाठी उभा राहत नाही. तो आपल्या दिव्य शक्तींद्वारे या लोकांवर शासन करतो; तो प्रत्येक भूतात राहतो; सर्व लोक निर्माण करून तो, रक्षक, काळाच्या शेवटी त्यांना गुंडाळून टाकतो&#x27; (3.2). ही ओळख म्हणजे या उपनिषदाचा सर्वांत धाडसी फटकारा आहे: वेदातील रुद्र — धनुर्धारी, वैद्य, ज्याची दयेसाठी प्रार्थना केली जाते तो भयंकर — हा एकच देव, सर्वांचे कारण व अंतर्यामी शासक असल्याचे जाहीर केले जाते.</p><p>अध्याय विश्वपुरुषाच्या भाषेत त्याचे स्तवन करतो. त्याचे डोळे सर्वत्र, मुख सर्वत्र, बाहू सर्वत्र व पाय सर्वत्र आहेत, आणि तो द्यावा-पृथ्वी घडवतो (3.3); तो देवांचे उगमस्थान व स्रोत आहे, विश्वाचा अधिपती आहे, ज्याने आरंभी हिरण्यगर्भ, सुवर्णगर्भ, निर्माण केला (3.4). रुद्र-स्तोत्रातून घेतलेले प्रार्थनेचे दोन श्लोक स्तवनात खंड घालतात: &#x27;हे रुद्रा, तुझे जे पवित्र रूप भयंकर नाही व पुण्य प्रकट करते, त्या तुझ्या सर्वांत कल्याणकारी रूपाने, हे गिरीशा, आम्हाला सुखी कर&#x27; (3.5); &#x27;फेकण्यासाठी तू हातात धरलेले बाण — तो कल्याणकारी कर, हे गिरीत्रा; मनुष्याला वा पशूला इजा करू नकोस&#x27; (3.6). मग पाठ त्याच्या सर्वांत प्रसिद्ध वाक्यापर्यंत चढतो: &#x27;मी हा महान पुरुष जाणतो, जो सूर्यासारखा तेजस्वी आहे आणि अंधाराच्या पलीकडे आहे. केवळ त्याला जाणूनच मनुष्य मृत्यू ओलांडतो; जाण्यासाठी दुसरा मार्ग नाही&#x27; (3.8).</p><p>विश्वाच्या पातळीवरून अध्याय हृदयाकडे आकुंचित होतो. त्या पुरुषाहून श्रेष्ठ वा कनिष्ठ काहीही नाही, जो आकाशात झाडाप्रमाणे निश्चल उभा आहे, आणि ज्याने हे सर्व भरले आहे (3.9); त्याला सर्वांची मुखे, शिरे व माना आहेत, आणि तो सर्व भूतांच्या बुद्धीत राहतो (3.11); तो महान प्रभू आहे, अंतःकरणाला त्याच्या शुद्धतम प्राप्तीकडे प्रेरणा देणारा आहे (3.12). &#x27;अंगुष्ठमात्र पुरुष, अंतरात्मा, मनुष्यांच्या हृदयांत नेहमी बसलेला आहे&#x27; (3.13) — या ग्रंथात वारंवार येणारा अंगुष्ठमात्र. पुरुषसूक्त थेट प्रतिध्वनित होते: हजार शिरे, हजार डोळे व हजार पाय, पृथ्वीला सर्व बाजूंनी व्यापून ती दहा अंगुळे ओलांडून उभा (3.14); &#x27;पुरुष हेच हे सर्व आहे, जे होते आणि जे होणार आहे&#x27; (3.15). त्याचे हात व पाय सर्वत्र व कान सर्वत्र आहेत, आणि तो सर्व व्यापतो (3.16); तो सर्व इंद्रियांच्या गुणांनी युक्त असल्यासारखा भासतो, तरी सर्व इंद्रियांनी रहित आहे (3.17); हातांशिवाय तो पकडतो व वेगाने हालतो, डोळ्यांशिवाय पाहतो, कानांशिवाय ऐकतो (3.19); आणि तो &#x27;सूक्ष्माहून सूक्ष्म व महानाहून महान आहे, प्रत्येक प्राण्याच्या हृदयात ठेवलेला&#x27;, जो इच्छा व शोक यांनी मुक्त असलेल्याला धात्याच्या प्रसादाने दिसतो (3.20).</p></div>
+<ul class="themes lang-en"><li>The possessor of the Net rules all worlds by his powers — and he is Rudra, one without a second (3.1–3.2)</li><li>Eyes, faces, arms and feet everywhere: the cosmic Person who fashions heaven and earth (3.3)</li><li>Prayer to Rudra&#x27;s benign form, and to his arrow made auspicious (3.5–3.6)</li><li>&#x27;I know this great Person, resplendent like the sun, beyond darkness&#x27; — no other path (3.8)</li><li>The thumb-sized Person ever seated in the hearts of men (3.13)</li><li>A thousand heads, a thousand eyes: the Puruṣa hymn echoed (3.14–3.15)</li><li>Without hands he grasps, without eyes he sees; subtler than the subtle, greater than the great (3.19–3.20)</li></ul><ul class="themes lang-mr"><li>जाळ्याचा स्वामी आपल्या शक्तींनी सर्व लोकांवर शासन करतो — आणि तो म्हणजे रुद्र, एकच, दुसरा नसलेला (3.1–3.2)</li><li>डोळे, मुखे, बाहू व पाय सर्वत्र: द्यावा-पृथ्वी घडवणारा विश्वपुरुष (3.3)</li><li>रुद्राच्या सौम्य रूपाला प्रार्थना, आणि त्याचा बाण कल्याणकारी करण्याची विनंती (3.5–3.6)</li><li>&#x27;मी हा महान पुरुष जाणतो, सूर्यासारखा तेजस्वी, अंधाराच्या पलीकडे&#x27; — दुसरा मार्ग नाही (3.8)</li><li>मनुष्यांच्या हृदयांत नेहमी बसलेला अंगुष्ठमात्र पुरुष (3.13)</li><li>हजार शिरे, हजार डोळे: पुरुषसूक्ताचा प्रतिध्वनी (3.14–3.15)</li><li>हातांशिवाय पकडतो, डोळ्यांशिवाय पाहतो; सूक्ष्माहून सूक्ष्म, महानाहून महान (3.19–3.20)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="54"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="54" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.1</span><span class="bl-mr lang-mr">श्लोक 3.1</span></span>
+  <span><span class="deva verse-first">य एको जालवानीशत ईशनीभिः सर्वांल्लोकानीशत ईशनीभिः । य एवैक उद्भवे सम्भवे च य एतद्विदुरमृतास्ते भवन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.2</span><span class="bl-mr lang-mr">श्लोक 3.2</span></span>
+  <span><span class="deva verse-first">एको हि रुद्रो न द्वितीयाय तस्थे य इमांल्लोकानीशत ईशनीभिः । प्रत्यङ्जनास्तिष्ठति सञ्चुकोचान्तकाले संसृज्य विश्वा भुवनानि गोपाः</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.3</span><span class="bl-mr lang-mr">श्लोक 3.3</span></span>
+  <span><span class="deva verse-first">विश्वतश्चक्षुरुत विश्वतोमुखो विश्वतोबाहुरुत विश्वतस्पात् । सम्बाहुभ्यां धमति सम्पतत्रैर्द्यावाभूमी जनयन्देव एकः</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.4</span><span class="bl-mr lang-mr">श्लोक 3.4</span></span>
+  <span><span class="deva verse-first">यो देवानां प्रभवश्चोद्भवश्च विश्वाधिपो रुद्रो महर्षिः । हिरण्यगर्भं जनयामास पूर्वं स नो बुद्ध्या शुभया संयुनक्तु</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.5</span><span class="bl-mr lang-mr">श्लोक 3.5</span></span>
+  <span><span class="deva verse-first">या ते रुद्रा शिवा तनूरघोराऽपापकाशिनी । तया नस्तनुवा शन्तमया गिरिशन्ताभिचाकशीहि</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.6</span><span class="bl-mr lang-mr">श्लोक 3.6</span></span>
+  <span><span class="deva verse-first">यामिषुं गिरिशन्त हस्ते बिभर्ष्यस्तवे । शिवां गिरित्र तां कुरु मा हिंसीः पुरुषं जगत्</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.7</span><span class="bl-mr lang-mr">श्लोक 3.7</span></span>
+  <span><span class="deva verse-first">ततः परं ब्रह्म परं बृहन्तं यथा निकायं सर्वभूतेषु गूढम् । विश्वस्यैकं परिवेष्टितारमीशं तं ज्ञात्वाऽमृता भवन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.8</span><span class="bl-mr lang-mr">श्लोक 3.8</span></span>
+  <span><span class="deva verse-first">वेदाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात् । तमेव विदित्वातिमृत्युमेति नान्यः पन्था विद्यतेऽयनाय</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.9</span><span class="bl-mr lang-mr">श्लोक 3.9</span></span>
+  <span><span class="deva verse-first">यस्मात्परं नापरमस्ति किंचिद्यस्मान्नणीयो न ज्यायोऽस्ति किंचित् । वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण सर्वम्</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.10</span><span class="bl-mr lang-mr">श्लोक 3.10</span></span>
+  <span><span class="deva verse-first">ततो यदुत्तरतरं यदरूपमनामयम् । य एतद्विदुरमृतास्ते भवन्त्यथेतरे दुःखमेवापियन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.11</span><span class="bl-mr lang-mr">श्लोक 3.11</span></span>
+  <span><span class="deva verse-first">सर्वाननशिरोग्रीवः सर्वभूतगुहाशयः । सर्वव्यापी स भगवांस्तस्मात्सर्वगतः शिवः</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.12</span><span class="bl-mr lang-mr">श्लोक 3.12</span></span>
+  <span><span class="deva verse-first">महान्प्रभुर्वै पुरुषः सत्वस्यैष प्रवर्तकः । सुनिर्मलामिमां प्राप्तिमीशानो ज्योतिरव्ययः</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.13</span><span class="bl-mr lang-mr">श्लोक 3.13</span></span>
+  <span><span class="deva verse-first">अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये सन्निविष्टः । हृदा मनीषा मनसाभिक्लृप्तो य एतद्विदुरमृतास्ते भवन्ति</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.14</span><span class="bl-mr lang-mr">श्लोक 3.14</span></span>
+  <span><span class="deva verse-first">सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् । स भूमिं विश्वतो वृत्वाऽत्यतिष्ठद्दशाङ्गुलम्</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.15</span><span class="bl-mr lang-mr">श्लोक 3.15</span></span>
+  <span><span class="deva verse-first">पुरुष एवेदँसर्वं यद्भूतं यच्च भव्यम् । उतामृतत्वस्येशानो यदन्नेनातिरोहति</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.16</span><span class="bl-mr lang-mr">श्लोक 3.16</span></span>
+  <span><span class="deva verse-first">सर्वतः पाणिपादं तत्सर्वतोऽक्षिशिरोमुखम् । सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.17</span><span class="bl-mr lang-mr">श्लोक 3.17</span></span>
+  <span><span class="deva verse-first">सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् । सर्वस्य प्रभुमीशानं सर्वस्य शरणं सुहृत्</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.18</span><span class="bl-mr lang-mr">श्लोक 3.18</span></span>
+  <span><span class="deva verse-first">नवद्वारे पुरे देही हंसो लेलायते बहिः । वशी सर्वस्य लोकस्य स्थावरस्य चरस्य च</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.19</span><span class="bl-mr lang-mr">श्लोक 3.19</span></span>
+  <span><span class="deva verse-first">अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः । स वेत्ति वेद्यं न च तस्यास्ति वेत्ता तमाहुरग्र्यं पुरुषं महान्तम्</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.20</span><span class="bl-mr lang-mr">श्लोक 3.20</span></span>
+  <span><span class="deva verse-first">अणोरणीयान्महतो महीयानात्मा गुहायां निहितोऽस्य जन्तोः । तमक्रतुं पश्यति वीतशोको धातुप्रसादान्महिमानमीशम्</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3.21</span><span class="bl-mr lang-mr">श्लोक 3.21</span></span>
+  <span><span class="deva verse-first">वेदाहमेतमजरं पुराणं सर्वात्मानं सर्वगतं विभुत्वात् । जन्मनिरोधं प्रवदन्ति यस्य ब्रह्मवादिनो हि प्रवदन्ति नित्यम्</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 2 — Yoga: The Path of Meditation</div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 4 — The One God in All Beings: Māyā and Her Lord</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Śvetāśvatara Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">श्वेताश्वतर उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'shvetashvatara-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
