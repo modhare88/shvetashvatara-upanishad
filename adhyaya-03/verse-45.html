@@ -127,6 +127,14 @@ body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 /*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
 body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
 </style>
 <link rel="stylesheet" href="../audio/verse-audio.css">
 </head>
@@ -148,6 +156,7 @@ body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-m
 <h1><span class="bl-en lang-en">Verse 3.12</span><span class="bl-mr lang-mr">श्लोक 3.12</span></h1>
 <p class="meta"><span class="bl-en lang-en">Adhyāya 3 · तृतीयोऽध्यायः · Verse 45 of 113</span><span class="bl-mr lang-mr">अध्याय 3 · तृतीयोऽध्यायः · श्लोक 45 / 113</span></p>
 <p class="chandas"><span class="bl-en lang-en">Form · verse (padya) · Verse (padya) — segments of 16, 16 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · पद्य — खंड: 16, 16 अक्षरे (प्राप्त पाठावरून मोजलेले)</span></p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
 
 <div class="verse-block">
   <div class="deva verse-deva">महान्प्रभुर्वै पुरुषः सत्वस्यैष प्रवर्तकः । सुनिर्मलामिमां प्राप्तिमीशानो ज्योतिरव्ययः</div>
